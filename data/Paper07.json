@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Gestalt principle describes the tendency to perceive objects moving in the same direction as related?",
+    "options": [
+      "Common Fate",
+      "Continuity",
+      "Proximity",
+      "Similarity"
+    ],
+    "answer": "Common Fate",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Matplotlib, what does `plt.hist()` return?",
+    "options": [
+      "The frequency counts, bin edges, and patches",
+      "Only the frequency counts",
+      "The plot object",
+      "The mean and standard deviation"
+    ],
+    "answer": "The frequency counts, bin edges, and patches",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Seaborn function is a figure-level function for drawing distribution plots (histograms, KDEs, ECDFs)?",
+    "options": [
+      "sns.displot",
+      "sns.histplot",
+      "sns.kdeplot",
+      "sns.ecdfplot"
+    ],
+    "answer": "sns.displot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Plotly Express, how do you set the range of the x-axis manually?",
+    "options": [
+      "range_x=[min, max]",
+      "xlim=[min, max]",
+      "x_range=[min, max]",
+      "axis_x=[min, max]"
+    ],
+    "answer": "range_x=[min, max]",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which parameter in Dash's `@app.callback` prevents the callback from firing when the app first loads?",
+    "options": [
+      "prevent_initial_call=True",
+      "initial_fire=False",
+      "load_trigger=False",
+      "startup=False"
+    ],
+    "answer": "prevent_initial_call=True",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In NetworkX, `nx.degree_centrality(G)` returns:",
+    "options": [
+      "A dictionary where keys are nodes and values are their degree centrality scores",
+      "The average degree of the graph",
+      "The node with the highest degree",
+      "A list of degrees"
+    ],
+    "answer": "A dictionary where keys are nodes and values are their degree centrality scores",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "To add a legend title in Matplotlib, use:",
+    "options": [
+      "plt.legend(title='Legend Title')",
+      "plt.legend_title('Legend Title')",
+      "plt.title_legend('Legend Title')",
+      "ax.set_legend_title('Legend Title')"
+    ],
+    "answer": "plt.legend(title='Legend Title')",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Seaborn function is best for visualizing the correlation matrix of a dataset?",
+    "options": [
+      "sns.heatmap",
+      "sns.clustermap",
+      "sns.corrplot",
+      "sns.matrixplot"
+    ],
+    "answer": "sns.heatmap",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Bokeh, what is the purpose of `curdoc().add_root(plot)`?",
+    "options": [
+      "To add the plot to the current document for server-side rendering (Bokeh server)",
+      "To save the plot to a file",
+      "To display the plot in a notebook",
+      "To add a root node to a graph"
+    ],
+    "answer": "To add the plot to the current document for server-side rendering (Bokeh server)",
+    "difficulty": "Hard",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "The 'Small World Phenomenon' in networks refers to the property that:",
+    "options": [
+      "Most nodes can be reached from every other node by a small number of hops",
+      "The network has very few nodes",
+      "The network is fully connected",
+      "All nodes have the same degree"
+    ],
+    "answer": "Most nodes can be reached from every other node by a small number of hops",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which visual attribute is pre-attentive and effective for quantitative data?",
+    "options": [
+      "Line Length",
+      "Shape",
+      "Enclosure",
+      "Rotation"
+    ],
+    "answer": "Line Length",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Matplotlib, `ax.set_xticks([])` is used to:",
+    "options": [
+      "Remove the x-axis ticks",
+      "Set the ticks to default",
+      "Add empty ticks",
+      "Hide the x-axis label"
+    ],
+    "answer": "Remove the x-axis ticks",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Plotly object manages the data to be visualized?",
+    "options": [
+      "Traces",
+      "Layout",
+      "Frames",
+      "Config"
+    ],
+    "answer": "Traces",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Dash, what is the default value of the `persistence` property in input components?",
+    "options": [
+      "False",
+      "True",
+      "'memory'",
+      "'local'"
+    ],
+    "answer": "False",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Seaborn, `sns.pairplot` excludes which type of data by default?",
+    "options": [
+      "Categorical/Non-numeric data",
+      "Floating point numbers",
+      "Integer data",
+      "Boolean data"
+    ],
+    "answer": "Categorical/Non-numeric data",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which NetworkX layout is best for visualizing trees or hierarchies?",
+    "options": [
+      "Kamada-Kawai layout",
+      "Spectral layout",
+      "Hierarchy layout (often custom or via external tools like Graphviz)",
+      "Random layout"
+    ],
+    "answer": "Hierarchy layout (often custom or via external tools like Graphviz)",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Matplotlib, `bbox_inches='tight'` in `savefig()` is used to:",
+    "options": [
+      "Minimize whitespace around the plot",
+      "Make the bounding box square",
+      "Increase the resolution",
+      "Add a border"
+    ],
+    "answer": "Minimize whitespace around the plot",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Dash component is used to display a loading spinner while a callback is running?",
+    "options": [
+      "dcc.Loading",
+      "dcc.Spinner",
+      "dcc.Wait",
+      "html.Loader"
+    ],
+    "answer": "dcc.Loading",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "What is the primary use of `sns.residplot`?",
+    "options": [
+      "To plot the residuals of a linear regression",
+      "To plot resident data",
+      "To plot a residence time distribution",
+      "To plot a heatmap"
+    ],
+    "answer": "To plot the residuals of a linear regression",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Plotly, `fig.update_layout(showlegend=False)` will:",
+    "options": [
+      "Hide the legend",
+      "Show the legend",
+      "Move the legend",
+      "Delete the legend object"
+    ],
+    "answer": "Hide the legend",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which of the following is a drawback of using 3D charts for 2D data?",
+    "options": [
+      "Occlusion and difficulty in reading exact values",
+      "They are too colorful",
+      "They take less memory",
+      "They are always more accurate"
+    ],
+    "answer": "Occlusion and difficulty in reading exact values",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Matplotlib, what is `rcParams`?",
+    "options": [
+      "A dictionary-like object to handle default configuration settings",
+      "A function to plot parameters",
+      "A library for random colors",
+      "A module for recursion"
+    ],
+    "answer": "A dictionary-like object to handle default configuration settings",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Dash component is used to confirm an action (e.g., 'Are you sure?')?",
+    "options": [
+      "dcc.ConfirmDialog",
+      "dcc.Alert",
+      "dcc.Popup",
+      "html.Confirm"
+    ],
+    "answer": "dcc.ConfirmDialog",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In NetworkX, `nx.is_connected(G)` checks:",
+    "options": [
+      "If the graph G is fully connected (complete graph)",
+      "If there is a path between every pair of nodes in the graph",
+      "If the graph has no cycles",
+      "If the graph is directed"
+    ],
+    "answer": "If there is a path between every pair of nodes in the graph",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Seaborn function plots a univariate distribution along the x-axis using kernel density estimation (looks like a mountain range)?",
+    "options": [
+      "sns.kdeplot",
+      "sns.rugplot",
+      "sns.stripplot",
+      "sns.barplot"
+    ],
+    "answer": "sns.kdeplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Bokeh, a `ColumnDataSource` can be created from:",
+    "options": [
+      "A Pandas DataFrame",
+      "A dictionary of lists/arrays",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "answer": "Both A and B",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Matplotlib marker code represents a triangle pointing up?",
+    "options": [
+      "'^'",
+      "'v'",
+      "'>'",
+      "'<'"
+    ],
+    "answer": "'^'",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Plotly Express, `px.scatter_matrix()` creates:",
+    "options": [
+      "A grid of scatter plots comparing every variable against every other variable",
+      "A single scatter plot",
+      "A matrix of numbers",
+      "A 3D scatter plot"
+    ],
+    "answer": "A grid of scatter plots comparing every variable against every other variable",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Dash component allows for tabbed navigation content?",
+    "options": [
+      "dcc.Tabs",
+      "dcc.Nav",
+      "html.Tabs",
+      "dcc.Pages"
+    ],
+    "answer": "dcc.Tabs",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In NetworkX, a 'Weighted Graph' is one where:",
+    "options": [
+      "Edges have a numeric attribute (e.g., distance, cost)",
+      "Nodes have weights",
+      "The graph is heavy",
+      "Edges have direction"
+    ],
+    "answer": "Edges have a numeric attribute (e.g., distance, cost)",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "What is the main purpose of a 'Diverging' color palette?",
+    "options": [
+      "To visualize deviation from a median or zero point",
+      "To show categorical differences",
+      "To show sequential progression",
+      "To show random data"
+    ],
+    "answer": "To visualize deviation from a median or zero point",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Matplotlib, `plt.subplots(nrows=2, ncols=2, sharex=True)` ensures that:",
+    "options": [
+      "All subplots share the same x-axis scale and tick labels",
+      "All subplots share the same y-axis",
+      "All subplots have the same title",
+      "All subplots share the same data"
+    ],
+    "answer": "All subplots share the same x-axis scale and tick labels",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which argument in `dcc.Dropdown` allows the user to clear the selection?",
+    "options": [
+      "clearable=True",
+      "delete=True",
+      "remove=True",
+      "allow_none=True"
+    ],
+    "answer": "clearable=True",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Seaborn, `sns.pointplot` displays:",
+    "options": [
+      "Point estimates and confidence intervals using scatter plot points and error bars",
+      "All data points",
+      "A regression line",
+      "A histogram"
+    ],
+    "answer": "Point estimates and confidence intervals using scatter plot points and error bars",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Bokeh tool allows you to pan the plot?",
+    "options": [
+      "PanTool",
+      "MoveTool",
+      "DragTool",
+      "ScrollTool"
+    ],
+    "answer": "PanTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In NetworkX, `nx.write_gexf(G, path)` is used to:",
+    "options": [
+      "Save the graph in GEXF format",
+      "Read a graph from GEXF",
+      "Visualize the graph",
+      "Delete the graph"
+    ],
+    "answer": "Save the graph in GEXF format",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "The 'Hue' channel in visualization is most effective for encoding:",
+    "options": [
+      "Categorical/Nominal data",
+      "Quantitative data",
+      "Ordinal data",
+      "Temporal data"
+    ],
+    "answer": "Categorical/Nominal data",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Matplotlib, `ax.twiny()` creates:",
+    "options": [
+      "A new Axes with an invisible y-axis and an independent x-axis positioned at the top",
+      "A new Axes with an invisible x-axis",
+      "A copy of the current axes",
+      "Two identical plots"
+    ],
+    "answer": "A new Axes with an invisible y-axis and an independent x-axis positioned at the top",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "Which Plotly Express function is used for Gantt charts?",
+    "options": [
+      "px.timeline",
+      "px.gantt",
+      "px.bar_time",
+      "px.schedule"
+    ],
+    "answer": "px.timeline",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 07",
+    "question": "In Dash, the `dcc.Link` component is used to:",
+    "options": [
+      "Navigate to different URLs in a multi-page app without refreshing the page",
+      "Link to an external CSS file",
+      "Connect two callback functions",
+      "Create a hyperlink to an external website"
+    ],
+    "answer": "Navigate to different URLs in a multi-page app without refreshing the page",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 13",
+    "question": "Which of the following data types represents categories with no intrinsic order?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Interval",
+      "Ratio"
+    ],
+    "answer": "Nominal",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Matplotlib, `plt.scatter(x, y, c=z)` uses the values in `z` to determine:",
+    "options": [
+      "The color of each point",
+      "The size of each point",
+      "The transparency of each point",
+      "The shape of each point"
+    ],
+    "answer": "The color of each point",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Seaborn function creates a categorical scatter plot where the points are adjusted (jittered) to avoid overlap?",
+    "options": [
+      "sns.swarmplot",
+      "sns.stripplot (with jitter=True)",
+      "sns.jitterplot",
+      "sns.pointplot"
+    ],
+    "answer": "sns.stripplot (with jitter=True)",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Plotly, `fig.update_layout(template='plotly_dark')` changes:",
+    "options": [
+      "The visual theme of the entire figure to a dark background",
+      "Only the plot area background",
+      "The font color to black",
+      "The line colors only"
+    ],
+    "answer": "The visual theme of the entire figure to a dark background",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Dash component allows users to input a single line of text?",
+    "options": [
+      "dcc.Input(type='text')",
+      "dcc.TextEntry",
+      "html.TextInput",
+      "dcc.StringField"
+    ],
+    "answer": "dcc.Input(type='text')",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In NetworkX, `nx.degree(G)` returns:",
+    "options": [
+      "A DegreeView object containing nodes and their degrees",
+      "The maximum degree",
+      "The average degree",
+      "A list of edges"
+    ],
+    "answer": "A DegreeView object containing nodes and their degrees",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "To create a histogram in Matplotlib, use:",
+    "options": [
+      "plt.hist()",
+      "plt.bar()",
+      "plt.histogram()",
+      "plt.frequency()"
+    ],
+    "answer": "plt.hist()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Seaborn function is best for visualizing the bivariate distribution of two variables using kernel density estimation?",
+    "options": [
+      "sns.kdeplot(x=x, y=y)",
+      "sns.jointplot(kind='kde')",
+      "sns.heatmap",
+      "Both A and B"
+    ],
+    "answer": "Both A and B",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Bokeh, `p.xaxis.axis_label_text_font_size = '14pt'` sets:",
+    "options": [
+      "The font size of the x-axis label",
+      "The font size of the tick labels",
+      "The title font size",
+      "The legend font size"
+    ],
+    "answer": "The font size of the x-axis label",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "A 'Cycle' in a graph is a path that:",
+    "options": [
+      "Starts and ends at the same node",
+      "Visits every node exactly once",
+      "Has no repeated edges",
+      "Is the shortest path"
+    ],
+    "answer": "Starts and ends at the same node",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which visual variable is most effective for encoding quantitative data?",
+    "options": [
+      "Position",
+      "Color Hue",
+      "Texture",
+      "Shape"
+    ],
+    "answer": "Position",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Matplotlib, `ax.set_ylim([0, 100])` sets:",
+    "options": [
+      "The limits of the y-axis",
+      "The ticks of the y-axis",
+      "The label of the y-axis",
+      "The scale of the y-axis"
+    ],
+    "answer": "The limits of the y-axis",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Plotly trace type is used for a 3D surface plot?",
+    "options": [
+      "go.Surface",
+      "go.Mesh3d",
+      "go.Scatter3d",
+      "go.Contour"
+    ],
+    "answer": "go.Surface",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Dash, `app.layout = html.Div([...])` defines:",
+    "options": [
+      "The structure and components of the application interface",
+      "The server configuration",
+      "The database connection",
+      "The callback logic"
+    ],
+    "answer": "The structure and components of the application interface",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Seaborn, `sns.regplot` draws:",
+    "options": [
+      "A scatter plot with a linear regression line",
+      "A residual plot",
+      "A histogram",
+      "A box plot"
+    ],
+    "answer": "A scatter plot with a linear regression line",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In NetworkX, `nx.connected_components(G)` is valid for:",
+    "options": [
+      "Undirected graphs only",
+      "Directed graphs only",
+      "Trees only",
+      "Bipartite graphs only"
+    ],
+    "answer": "Undirected graphs only",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Matplotlib function adds a title to the current figure?",
+    "options": [
+      "plt.suptitle()",
+      "plt.title()",
+      "plt.figure_title()",
+      "plt.set_title()"
+    ],
+    "answer": "plt.suptitle()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Seaborn, `sns.pairplot` is useful for:",
+    "options": [
+      "Visualizing pairwise relationships in a dataset",
+      "Plotting a single variable",
+      "Creating a heatmap",
+      "Clustering data"
+    ],
+    "answer": "Visualizing pairwise relationships in a dataset",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Bokeh tool allows users to zoom into a specific rectangular region?",
+    "options": [
+      "BoxZoomTool",
+      "WheelZoomTool",
+      "PanTool",
+      "ZoomInTool"
+    ],
+    "answer": "BoxZoomTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "The 'Closeness Centrality' of a node measures:",
+    "options": [
+      "How close the node is to all other nodes (reciprocal of sum of distances)",
+      "The number of neighbors",
+      "The number of shortest paths passing through it",
+      "The importance of neighbors"
+    ],
+    "answer": "How close the node is to all other nodes (reciprocal of sum of distances)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which principle states that objects that are close together are perceived as a group?",
+    "options": [
+      "Proximity",
+      "Similarity",
+      "Continuity",
+      "Closure"
+    ],
+    "answer": "Proximity",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Matplotlib, `ax.spines['top'].set_visible(False)` removes:",
+    "options": [
+      "The top border of the plot",
+      "The top tick marks",
+      "The title",
+      "The legend"
+    ],
+    "answer": "The top border of the plot",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Dash component property triggers a callback when a button is clicked?",
+    "options": [
+      "n_clicks",
+      "value",
+      "clicked",
+      "submit"
+    ],
+    "answer": "n_clicks",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Seaborn, `sns.violinplot` displays:",
+    "options": [
+      "The kernel density estimate of the data at different values",
+      "Only the summary statistics",
+      "All data points",
+      "A regression line"
+    ],
+    "answer": "The kernel density estimate of the data at different values",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which NetworkX function checks if a graph has an Eulerian path?",
+    "options": [
+      "nx.is_eulerian(G)",
+      "nx.has_eulerian_path(G)",
+      "nx.check_eulerian(G)",
+      "nx.euler_path(G)"
+    ],
+    "answer": "nx.has_eulerian_path(G)",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Plotly function saves the figure as an interactive HTML file?",
+    "options": [
+      "fig.write_html()",
+      "fig.save_html()",
+      "fig.export_html()",
+      "fig.to_html()"
+    ],
+    "answer": "fig.write_html()",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Matplotlib, `plt.tight_layout()` adjusts:",
+    "options": [
+      "Subplot params so that subplots are nicely fit in the figure",
+      "The figure size",
+      "The font size",
+      "The color scheme"
+    ],
+    "answer": "Subplot params so that subplots are nicely fit in the figure",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Dash component creates a slider with two handles for selecting a range?",
+    "options": [
+      "dcc.RangeSlider",
+      "dcc.Slider(range=True)",
+      "dcc.DoubleSlider",
+      "html.RangeInput"
+    ],
+    "answer": "dcc.RangeSlider",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Seaborn, `hue` is used to:",
+    "options": [
+      "Group data by a categorical variable and color elements accordingly",
+      "Set the background color",
+      "Change the color palette",
+      "Add a title"
+    ],
+    "answer": "Group data by a categorical variable and color elements accordingly",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Bokeh model is used to arrange plots in a row?",
+    "options": [
+      "row",
+      "column",
+      "grid",
+      "layout"
+    ],
+    "answer": "row",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "What is the primary purpose of a 'Treemap'?",
+    "options": [
+      "To visualize hierarchical data using nested rectangles",
+      "To show trends over time",
+      "To show correlation",
+      "To show geographic data"
+    ],
+    "answer": "To visualize hierarchical data using nested rectangles",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Matplotlib, `ax.legend(loc='best')` places the legend:",
+    "options": [
+      "Where it overlaps the least with the data",
+      "In the top right corner",
+      "Outside the plot",
+      "In the center"
+    ],
+    "answer": "Where it overlaps the least with the data",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Dash library contains core components like graphs and dropdowns?",
+    "options": [
+      "dash_core_components (dcc)",
+      "dash_html_components (html)",
+      "dash_table",
+      "dash_bootstrap_components"
+    ],
+    "answer": "dash_core_components (dcc)",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Seaborn, `sns.countplot` shows:",
+    "options": [
+      "The count of observations in each categorical bin",
+      "The mean of a variable",
+      "The distribution density",
+      "A scatter plot"
+    ],
+    "answer": "The count of observations in each categorical bin",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In NetworkX, `nx.shortest_path(G, source, target)` returns:",
+    "options": [
+      "A list of nodes in the shortest path",
+      "The length of the path",
+      "A boolean",
+      "The edges in the path"
+    ],
+    "answer": "A list of nodes in the shortest path",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Plotly Express function creates a bar chart?",
+    "options": [
+      "px.bar",
+      "px.barchart",
+      "px.column",
+      "px.histogram"
+    ],
+    "answer": "px.bar",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Matplotlib, `plt.savefig('plot.png', dpi=300)` sets:",
+    "options": [
+      "The resolution (dots per inch)",
+      "The size in pixels",
+      "The background color",
+      "The transparency"
+    ],
+    "answer": "The resolution (dots per inch)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Dash component allows for uploading files?",
+    "options": [
+      "dcc.Upload",
+      "dcc.File",
+      "html.Upload",
+      "dcc.Input"
+    ],
+    "answer": "dcc.Upload",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "In Seaborn, `sns.heatmap` requires data in:",
+    "options": [
+      "A matrix format (rectangular dataset)",
+      "Long format",
+      "A list",
+      "A dictionary"
+    ],
+    "answer": "A matrix format (rectangular dataset)",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 13",
+    "question": "Which Bokeh glyph draws a line?",
+    "options": [
+      "p.line()",
+      "p.curve()",
+      "p.path()",
+      "p.draw_line()"
+    ],
+    "answer": "p.line()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  }
+]

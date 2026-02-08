@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 09",
+    "question": "Which of the following is NOT a valid value for the `orient` parameter in Seaborn categorical plots?",
+    "options": [
+      "'v'",
+      "'h'",
+      "'x'",
+      "'vertical'"
+    ],
+    "answer": "'x'",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Matplotlib, which function is used to display a 2D image data (e.g., a heatmap or photograph)?",
+    "options": [
+      "plt.imshow()",
+      "plt.image()",
+      "plt.show_img()",
+      "plt.display()"
+    ],
+    "answer": "plt.imshow()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Plotly Express function is best suited for visualizing the distribution of a single numerical variable?",
+    "options": [
+      "px.histogram",
+      "px.scatter",
+      "px.line",
+      "px.pie"
+    ],
+    "answer": "px.histogram",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Dash, the `app.callback` decorator connects:",
+    "options": [
+      "Input components to Output components via a Python function",
+      "HTML to CSS",
+      "The server to the database",
+      "Two different Dash apps"
+    ],
+    "answer": "Input components to Output components via a Python function",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In NetworkX, `nx.pagerank(G)` calculates:",
+    "options": [
+      "The PageRank of the nodes in the graph",
+      "The number of pages in the graph",
+      "The ranking of edges",
+      "The shortest path"
+    ],
+    "answer": "The PageRank of the nodes in the graph",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Bokeh model allows you to link selections across multiple plots?",
+    "options": [
+      "ColumnDataSource",
+      "LinkedSelection",
+      "CrossFilter",
+      "SharedData"
+    ],
+    "answer": "ColumnDataSource",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "According to the 'Principle of Similarity', objects that share which attributes are perceived as a group?",
+    "options": [
+      "Shape, color, size, or orientation",
+      "Location only",
+      "Movement only",
+      "Time of appearance"
+    ],
+    "answer": "Shape, color, size, or orientation",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Matplotlib, `ax.grid(color='r', linestyle='-', linewidth=2)` will:",
+    "options": [
+      "Customize the appearance of the grid lines",
+      "Remove the grid",
+      "Change the background color",
+      "Change the axis spines"
+    ],
+    "answer": "Customize the appearance of the grid lines",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Dash component is used to create a dropdown menu with multi-select capability?",
+    "options": [
+      "dcc.Dropdown(multi=True)",
+      "dcc.MultiSelect",
+      "dcc.Select(multiple=True)",
+      "html.Select(multiple=True)"
+    ],
+    "answer": "dcc.Dropdown(multi=True)",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Seaborn, `sns.lmplot` combines which two plots?",
+    "options": [
+      "Scatter plot and Regression line",
+      "Line plot and Bar plot",
+      "Box plot and Swarm plot",
+      "Heatmap and Dendrogram"
+    ],
+    "answer": "Scatter plot and Regression line",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Plotly object allows for creating subplots?",
+    "options": [
+      "make_subplots",
+      "create_subplots",
+      "go.Subplot",
+      "px.subplots"
+    ],
+    "answer": "make_subplots",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In NetworkX, a 'Self-loop' is:",
+    "options": [
+      "An edge that connects a node to itself",
+      "A cycle of length 3",
+      "A disconnected node",
+      "A directed edge"
+    ],
+    "answer": "An edge that connects a node to itself",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Matplotlib function calculates and plots the autocorrelation of a time series?",
+    "options": [
+      "plt.acorr()",
+      "plt.autocorr()",
+      "plt.corr()",
+      "plt.ts_plot()"
+    ],
+    "answer": "plt.acorr()",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Dash, the `dcc.Graph` component uses which library under the hood for rendering?",
+    "options": [
+      "Plotly.js",
+      "D3.js directly",
+      "Chart.js",
+      "Matplotlib"
+    ],
+    "answer": "Plotly.js",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Seaborn function is best for visualizing a bivariate distribution using hexagonal bins?",
+    "options": [
+      "sns.jointplot(kind='hex')",
+      "sns.hexplot",
+      "sns.scatterplot(kind='hex')",
+      "sns.heatmap(shape='hex')"
+    ],
+    "answer": "sns.jointplot(kind='hex')",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "The 'Degree' of a node in a directed graph is split into:",
+    "options": [
+      "In-degree and Out-degree",
+      "Up-degree and Down-degree",
+      "Left-degree and Right-degree",
+      "Source-degree and Target-degree"
+    ],
+    "answer": "In-degree and Out-degree",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Bokeh, `p.toolbar_location = None` will:",
+    "options": [
+      "Hide the toolbar",
+      "Move the toolbar to the top",
+      "Disable all tools",
+      "Create a custom toolbar"
+    ],
+    "answer": "Hide the toolbar",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which visual channel has the highest accuracy for quantitative data?",
+    "options": [
+      "Position",
+      "Area",
+      "Volume",
+      "Color Saturation"
+    ],
+    "answer": "Position",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Matplotlib, `plt.pie()` creates:",
+    "options": [
+      "A pie chart",
+      "A donut chart",
+      "A bar chart",
+      "A scatter plot"
+    ],
+    "answer": "A pie chart",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Dash component allows users to input a number?",
+    "options": [
+      "dcc.Input(type='number')",
+      "dcc.NumberInput",
+      "dcc.Integer",
+      "html.Number"
+    ],
+    "answer": "dcc.Input(type='number')",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Seaborn, `sns.despine()` is used to:",
+    "options": [
+      "Remove the top and right spines from the plot",
+      "Remove all spines",
+      "Add spines to the plot",
+      "Thicken the spines"
+    ],
+    "answer": "Remove the top and right spines from the plot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which NetworkX function finds all the cliques in a graph?",
+    "options": [
+      "nx.find_cliques(G)",
+      "nx.cliques(G)",
+      "nx.get_cliques(G)",
+      "nx.all_cliques(G)"
+    ],
+    "answer": "nx.find_cliques(G)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Plotly Express function creates a 3D scatter plot?",
+    "options": [
+      "px.scatter_3d",
+      "px.scatter3d",
+      "px.plot_3d",
+      "px.three_d_scatter"
+    ],
+    "answer": "px.scatter_3d",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Matplotlib, to set the y-axis to logarithmic scale, use:",
+    "options": [
+      "plt.yscale('log')",
+      "plt.log_y()",
+      "plt.axis('log_y')",
+      "ax.set_log('y')"
+    ],
+    "answer": "plt.yscale('log')",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Dash component is used to create a button?",
+    "options": [
+      "html.Button",
+      "dcc.Button",
+      "dcc.Clickable",
+      "html.Click"
+    ],
+    "answer": "html.Button",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Seaborn, `sns.pairplot(hue='species')` will:",
+    "options": [
+      "Color the points in the pairplot based on the 'species' column",
+      "Create a pairplot only for the 'species' column",
+      "Error, hue is not supported in pairplot",
+      "Change the background color"
+    ],
+    "answer": "Color the points in the pairplot based on the 'species' column",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "The 'Average Path Length' of a network is:",
+    "options": [
+      "The average number of steps along the shortest paths for all possible pairs of network nodes",
+      "The average length of all edges",
+      "The sum of all path lengths",
+      "The diameter divided by 2"
+    ],
+    "answer": "The average number of steps along the shortest paths for all possible pairs of network nodes",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Bokeh glyph creates a scatter plot with circles?",
+    "options": [
+      "p.circle()",
+      "p.scatter()",
+      "p.dot()",
+      "p.point()"
+    ],
+    "answer": "p.circle()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "What is 'Visual Encoding'?",
+    "options": [
+      "Mapping data attributes to visual attributes (e.g., length, color, position)",
+      "Compressing images",
+      "Writing code to generate visuals",
+      "Converting data to binary"
+    ],
+    "answer": "Mapping data attributes to visual attributes (e.g., length, color, position)",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Matplotlib, `plt.savefig('test.png', dpi=300)` sets:",
+    "options": [
+      "The resolution of the saved image to 300 dots per inch",
+      "The size of the image to 300 pixels",
+      "The transparency to 300",
+      "The color depth to 300"
+    ],
+    "answer": "The resolution of the saved image to 300 dots per inch",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Dash component displays a slider bar?",
+    "options": [
+      "dcc.Slider",
+      "dcc.RangeSlider",
+      "html.Input(type='range')",
+      "dcc.Bar"
+    ],
+    "answer": "dcc.Slider",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Seaborn, `sns.countplot(x='column')` displays:",
+    "options": [
+      "The count of observations in each categorical bin",
+      "The sum of values",
+      "The mean of values",
+      "A scatter plot"
+    ],
+    "answer": "The count of observations in each categorical bin",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Plotly function is used to create a parallel coordinates plot?",
+    "options": [
+      "px.parallel_coordinates",
+      "px.parcoords",
+      "go.ParCoords",
+      "All of the above (px or go)"
+    ],
+    "answer": "All of the above (px or go)",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In NetworkX, `nx.draw_networkx_nodes(G, pos)` draws:",
+    "options": [
+      "Only the nodes of the graph",
+      "Only the edges",
+      "The labels",
+      "The whole graph"
+    ],
+    "answer": "Only the nodes of the graph",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Matplotlib function creates a stem plot?",
+    "options": [
+      "plt.stem()",
+      "plt.stick()",
+      "plt.lollipop()",
+      "plt.spike()"
+    ],
+    "answer": "plt.stem()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In Dash, `dash.no_update` is used to:",
+    "options": [
+      "Prevent an output from being updated in a callback",
+      "Stop the app",
+      "Pause the server",
+      "Refresh the page"
+    ],
+    "answer": "Prevent an output from being updated in a callback",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Seaborn plot type is best for visualizing the distribution of a large dataset without overlapping points?",
+    "options": [
+      "sns.histplot or sns.kdeplot",
+      "sns.stripplot",
+      "sns.swarmplot (can be slow for large data)",
+      "sns.pointplot"
+    ],
+    "answer": "sns.histplot or sns.kdeplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "In NetworkX, 'Eccentricity' of a node is:",
+    "options": [
+      "The maximum distance from that node to all other nodes",
+      "The minimum distance",
+      "The average distance",
+      "The degree of the node"
+    ],
+    "answer": "The maximum distance from that node to all other nodes",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "Which Bokeh model is used to create a text input field?",
+    "options": [
+      "TextInput",
+      "TextEntry",
+      "InputField",
+      "StringInput"
+    ],
+    "answer": "TextInput",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 09",
+    "question": "A 'Stacked Area Chart' is useful for:",
+    "options": [
+      "Visualizing how the composition of a whole changes over time",
+      "Comparing discrete categories",
+      "Showing correlation",
+      "Mapping geospatial data"
+    ],
+    "answer": "Visualizing how the composition of a whole changes over time",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  }
+]

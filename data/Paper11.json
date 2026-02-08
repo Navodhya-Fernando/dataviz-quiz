@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Gestalt principle explains why we tend to perceive a set of individual elements as a single, recognizable shape or pattern?",
+    "options": [
+      "Closure",
+      "Pragnanz (Good Figure)",
+      "Proximity",
+      "Continuity"
+    ],
+    "answer": "Pragnanz (Good Figure)",
+    "difficulty": "Hard",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Matplotlib, which method allows you to set the background color of a specific Axes object?",
+    "options": [
+      "ax.set_facecolor()",
+      "ax.set_background()",
+      "plt.bgcolor()",
+      "ax.bg_color()"
+    ],
+    "answer": "ax.set_facecolor()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Seaborn function draws a categorical plot with non-overlapping points, similar to a bee swarm?",
+    "options": [
+      "sns.swarmplot",
+      "sns.stripplot",
+      "sns.jitterplot",
+      "sns.beeswarm"
+    ],
+    "answer": "sns.swarmplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Plotly, to use a pre-defined visual theme (like 'plotly_dark' or 'seaborn'), you set:",
+    "options": [
+      "fig.update_layout(template='theme_name')",
+      "fig.style = 'theme_name'",
+      "fig.set_theme('theme_name')",
+      "plt.style.use('theme_name')"
+    ],
+    "answer": "fig.update_layout(template='theme_name')",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which property of `dcc.Checklist` in Dash stores the currently selected items?",
+    "options": [
+      "value",
+      "selected",
+      "options",
+      "checked"
+    ],
+    "answer": "value",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In NetworkX, `nx.is_bipartite(G)` returns `True` if:",
+    "options": [
+      "The graph nodes can be divided into two disjoint sets such that every edge connects a node in one set to one in the other",
+      "The graph consists of two connected components",
+      "The graph is directed",
+      "The graph has exactly two nodes"
+    ],
+    "answer": "The graph nodes can be divided into two disjoint sets such that every edge connects a node in one set to one in the other",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "To draw a filled polygon in Matplotlib, use:",
+    "options": [
+      "plt.fill()",
+      "plt.polygon()",
+      "plt.draw_poly()",
+      "plt.shape()"
+    ],
+    "answer": "plt.fill()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Seaborn function is deprecated in favor of `displot` or `histplot` but was previously the standard for plotting univariate distributions?",
+    "options": [
+      "sns.distplot",
+      "sns.uniplot",
+      "sns.hist",
+      "sns.distribution"
+    ],
+    "answer": "sns.distplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Bokeh, `p.add_tools(HoverTool())` adds:",
+    "options": [
+      "A tool that displays data info when the mouse hovers over a glyph",
+      "A zoom tool",
+      "A pan tool",
+      "A selection tool"
+    ],
+    "answer": "A tool that displays data info when the mouse hovers over a glyph",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In NetworkX, the 'Clustering Coefficient' of a node is 0 if:",
+    "options": [
+      "None of its neighbors are connected to each other",
+      "It has no neighbors",
+      "It is fully connected to all other nodes",
+      "It is a central node"
+    ],
+    "answer": "None of its neighbors are connected to each other",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which type of data is best represented by a 'Slope Graph'?",
+    "options": [
+      "Comparing values of the same categories at two different time points",
+      "Distribution of a single variable",
+      "Geospatial data",
+      "Hierarchical data"
+    ],
+    "answer": "Comparing values of the same categories at two different time points",
+    "difficulty": "Hard",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Matplotlib, `plt.yscale('symlog')` sets the scale to:",
+    "options": [
+      "Symmetrical Logarithmic (allows negative values)",
+      "Standard Logarithmic",
+      "Linear",
+      "Exponential"
+    ],
+    "answer": "Symmetrical Logarithmic (allows negative values)",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Dash component is used to upload data (drag and drop)?",
+    "options": [
+      "dcc.Upload",
+      "dcc.FileDrop",
+      "html.Input(type='file')",
+      "dcc.Import"
+    ],
+    "answer": "dcc.Upload",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Seaborn, `sns.boxenplot` is optimized for:",
+    "options": [
+      "Large datasets, showing more quantiles than a standard box plot",
+      "Small datasets",
+      "Bivariate distributions",
+      "Time series data"
+    ],
+    "answer": "Large datasets, showing more quantiles than a standard box plot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Plotly Express function creates a polar chart (e.g., radar chart)?",
+    "options": [
+      "px.line_polar or px.scatter_polar",
+      "px.radar",
+      "px.spider",
+      "px.circle_plot"
+    ],
+    "answer": "px.line_polar or px.scatter_polar",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In NetworkX, `G.out_degree(n)` is valid only for:",
+    "options": [
+      "Directed Graphs (DiGraph)",
+      "Undirected Graphs",
+      "Trees",
+      "Bipartite Graphs"
+    ],
+    "answer": "Directed Graphs (DiGraph)",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which file format is vector-based and ensures high-quality scaling of plots?",
+    "options": [
+      "SVG (Scalable Vector Graphics)",
+      "PNG",
+      "JPEG",
+      "BMP"
+    ],
+    "answer": "SVG (Scalable Vector Graphics)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Seaborn, `sns.ecdfplot` plots:",
+    "options": [
+      "The Empirical Cumulative Distribution Function",
+      "The histogram",
+      "The density function",
+      "The error bars"
+    ],
+    "answer": "The Empirical Cumulative Distribution Function",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Bokeh model allows you to add a color bar to a plot?",
+    "options": [
+      "ColorBar",
+      "Legend",
+      "Palette",
+      "Gradient"
+    ],
+    "answer": "ColorBar",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "The 'Modularity' of a network measures:",
+    "options": [
+      "The strength of division of a network into modules (groups, clusters)",
+      "The number of nodes",
+      "The average degree",
+      "The path length"
+    ],
+    "answer": "The strength of division of a network into modules (groups, clusters)",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which of the following color blindness types is most common?",
+    "options": [
+      "Deuteranomaly (Red-Green)",
+      "Tritanopia (Blue-Yellow)",
+      "Monochromacy (Total)",
+      "Achromatopsia"
+    ],
+    "answer": "Deuteranomaly (Red-Green)",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Matplotlib, `ax.spines['right'].set_visible(False)`:",
+    "options": [
+      "Hides the right border of the plot",
+      "Hides the right y-axis ticks only",
+      "Moves the right spine to the center",
+      "Colors the right spine white"
+    ],
+    "answer": "Hides the right border of the plot",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Dash component provides a text area for multi-line input?",
+    "options": [
+      "dcc.Textarea",
+      "dcc.Input(type='textarea')",
+      "html.TextArea",
+      "dcc.TextBox"
+    ],
+    "answer": "dcc.Textarea",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Seaborn, `hue_order` allows you to:",
+    "options": [
+      "Specify the order in which hue levels appear in the legend and plot",
+      "Sort the dataframe",
+      "Change the hue colors",
+      "Group variables"
+    ],
+    "answer": "Specify the order in which hue levels appear in the legend and plot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Plotly, `fig.add_shape(type='rect', ...)` is used to:",
+    "options": [
+      "Draw a rectangle shape on the plot (e.g., for highlighting)",
+      "Change the plot shape to a rectangle",
+      "Add a rectangular marker",
+      "Create a bar chart"
+    ],
+    "answer": "Draw a rectangle shape on the plot (e.g., for highlighting)",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In NetworkX, `nx.k_core(G, k)` returns:",
+    "options": [
+      "The maximal subgraph that contains nodes of degree k or more",
+      "The core nodes of the graph",
+      "The nodes with degree exactly k",
+      "The shortest path of length k"
+    ],
+    "answer": "The maximal subgraph that contains nodes of degree k or more",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Matplotlib command clears the current axes but keeps the window open?",
+    "options": [
+      "plt.cla()",
+      "plt.clf()",
+      "plt.close()",
+      "plt.clear()"
+    ],
+    "answer": "plt.cla()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Seaborn, `sns.pairplot` excludes categorical variables by default. To include them, you often need to:",
+    "options": [
+      "Use `hue` to map them to color, but axes remain numeric",
+      "Convert them to numbers",
+      "Use `sns.catplot` instead",
+      "It is impossible to use categorical data in pairplot"
+    ],
+    "answer": "Use `hue` to map them to color, but axes remain numeric",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Bokeh glyph is used to create a scatter plot with square markers?",
+    "options": [
+      "p.square()",
+      "p.scatter(marker='square')",
+      "p.rect(width=1, height=1)",
+      "p.box()"
+    ],
+    "answer": "p.square()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "What is the 'Lie Factor' formula proposed by Tufte?",
+    "options": [
+      "Lie Factor = (Size of effect shown in graphic) / (Size of effect in data)",
+      "Lie Factor = (Data Ink) / (Total Ink)",
+      "Lie Factor = (Total Ink) / (Data Ink)",
+      "Lie Factor = (Size of effect in data) / (Size of effect shown in graphic)"
+    ],
+    "answer": "Lie Factor = (Size of effect shown in graphic) / (Size of effect in data)",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Matplotlib, `ax.invert_yaxis()` is used to:",
+    "options": [
+      "Reverse the direction of the y-axis (e.g., 0 at top)",
+      "Make the y-axis horizontal",
+      "Move the y-axis to the right side",
+      "Log-scale the y-axis"
+    ],
+    "answer": "Reverse the direction of the y-axis (e.g., 0 at top)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Dash callback Input property triggers a callback when the user presses 'Enter' in an input field?",
+    "options": [
+      "n_submit",
+      "value",
+      "n_clicks",
+      "enter_key"
+    ],
+    "answer": "n_submit",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Seaborn, `sns.rugplot` is typically used:",
+    "options": [
+      "Alongside a KDE or histogram to show exact data points as ticks",
+      "To create a heatmap",
+      "To show regression residuals",
+      "As a standalone complex plot"
+    ],
+    "answer": "Alongside a KDE or histogram to show exact data points as ticks",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which NetworkX function returns a list of all simple paths between source and target?",
+    "options": [
+      "nx.all_simple_paths(G, source, target)",
+      "nx.shortest_path(G, source, target)",
+      "nx.find_paths(G, source, target)",
+      "nx.paths(G)"
+    ],
+    "answer": "nx.all_simple_paths(G, source, target)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Plotly Express function creates an area chart (filled line chart)?",
+    "options": [
+      "px.area",
+      "px.line_filled",
+      "px.fill",
+      "px.surface"
+    ],
+    "answer": "px.area",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Matplotlib, `plt.annotate(xy=..., xytext=...)` uses `xytext` to define:",
+    "options": [
+      "The position of the text label (if different from the arrow point)",
+      "The text content",
+      "The arrow style",
+      "The font size"
+    ],
+    "answer": "The position of the text label (if different from the arrow point)",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which Dash component is used to store data in the browser's local storage (survives browser restart)?",
+    "options": [
+      "dcc.Store(storage_type='local')",
+      "dcc.Store(storage_type='session')",
+      "dcc.Store(storage_type='memory')",
+      "dcc.LocalStorage"
+    ],
+    "answer": "dcc.Store(storage_type='local')",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Seaborn, to move the legend to a specific location, you can access the matplotlib axes object and use:",
+    "options": [
+      "plt.legend(loc='...') or ax.legend(loc='...')",
+      "sns.move_legend()",
+      "sns.legend_loc()",
+      "It is impossible to move Seaborn legends"
+    ],
+    "answer": "plt.legend(loc='...') or ax.legend(loc='...')",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "Which NetworkX layout algorithm places nodes in concentric circles?",
+    "options": [
+      "nx.shell_layout",
+      "nx.circle_layout",
+      "nx.spiral_layout",
+      "nx.concentric_layout"
+    ],
+    "answer": "nx.shell_layout",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 11",
+    "question": "In Bokeh, `p.xaxis.axis_label = 'Label'` sets:",
+    "options": [
+      "The label of the x-axis",
+      "The title of the plot",
+      "The tick labels",
+      "The legend label"
+    ],
+    "answer": "The label of the x-axis",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  }
+]

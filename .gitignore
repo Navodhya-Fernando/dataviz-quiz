@@ -1,0 +1,27 @@
+/.env
+/.env.*
+!.env-sample
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+/.venv/
+/venv/
+/env/
+/.python-version
+
+# Streamlit
+/.streamlit/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log

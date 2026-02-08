@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 08",
+    "question": "Which visual channel is most effective for ordinal data according to effectiveness rankings?",
+    "options": [
+      "Color Saturation / Intensity",
+      "Position on a common scale",
+      "Shape",
+      "Texture"
+    ],
+    "answer": "Position on a common scale",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Matplotlib, to add a horizontal line across the axes, use:",
+    "options": [
+      "plt.axhline()",
+      "plt.hline()",
+      "plt.plot_horizontal()",
+      "plt.draw_line(h=True)"
+    ],
+    "answer": "plt.axhline()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Seaborn function is a figure-level function for drawing categorical plots onto a FacetGrid?",
+    "options": [
+      "sns.catplot",
+      "sns.barplot",
+      "sns.boxplot",
+      "sns.swarmplot"
+    ],
+    "answer": "sns.catplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Plotly Express, `px.density_heatmap` computes and plots:",
+    "options": [
+      "A 2D histogram or density plot",
+      "A 3D scatter plot",
+      "A contour plot",
+      "A choropleth map"
+    ],
+    "answer": "A 2D histogram or density plot",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Dash component is best for selecting a single item from a list of radio buttons?",
+    "options": [
+      "dcc.RadioItems",
+      "dcc.Checklist",
+      "dcc.Select",
+      "html.Radio"
+    ],
+    "answer": "dcc.RadioItems",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In NetworkX, `nx.clustering(G)` returns:",
+    "options": [
+      "The clustering coefficient for nodes",
+      "The number of clusters",
+      "The list of connected components",
+      "The modularity score"
+    ],
+    "answer": "The clustering coefficient for nodes",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "To save a figure in PDF format using Matplotlib, use:",
+    "options": [
+      "plt.savefig('figure.pdf')",
+      "plt.save_pdf('figure.pdf')",
+      "plt.export('figure.pdf')",
+      "plt.write_pdf('figure.pdf')"
+    ],
+    "answer": "plt.savefig('figure.pdf')",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Seaborn function is used to visualize the linear relationship as determined through regression?",
+    "options": [
+      "sns.regplot",
+      "sns.linearplot",
+      "sns.fitline",
+      "sns.trendplot"
+    ],
+    "answer": "sns.regplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Bokeh, `show(p)` will:",
+    "options": [
+      "Display the plot `p` in the browser or notebook",
+      "Show the properties of `p`",
+      "Print the HTML code",
+      "Save the plot"
+    ],
+    "answer": "Display the plot `p` in the browser or notebook",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "A 'Bipartite Graph' has nodes that can be divided into:",
+    "options": [
+      "Two disjoint sets where every edge connects a node in one set to one in the other",
+      "Two connected components",
+      "Two clusters with high modularity",
+      "A source set and a target set"
+    ],
+    "answer": "Two disjoint sets where every edge connects a node in one set to one in the other",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which of these is NOT a pre-attentive attribute?",
+    "options": [
+      "Reading text labels",
+      "Color hue",
+      "Size",
+      "Orientation"
+    ],
+    "answer": "Reading text labels",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Matplotlib, `ax.set_xlabel('Label')` sets the label for:",
+    "options": [
+      "The x-axis of the specific Axes object `ax`",
+      "The x-axis of all subplots",
+      "The title of the plot",
+      "The legend"
+    ],
+    "answer": "The x-axis of the specific Axes object `ax`",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Plotly trace type is used for basic 2D line and scatter plots?",
+    "options": [
+      "go.Scatter",
+      "go.Line",
+      "go.Point",
+      "go.Plot"
+    ],
+    "answer": "go.Scatter",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "The `dcc.Location` component in Dash tracks:",
+    "options": [
+      "The URL in the browser's address bar",
+      "The user's geographical location",
+      "The mouse cursor location",
+      "The file path"
+    ],
+    "answer": "The URL in the browser's address bar",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Seaborn, `sns.heatmap` requires data in which format?",
+    "options": [
+      "A rectangular dataset (matrix) where index/columns represent the grid",
+      "A long-form dataframe",
+      "A list of tuples",
+      "A dictionary"
+    ],
+    "answer": "A rectangular dataset (matrix) where index/columns represent the grid",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In NetworkX, `G.add_nodes_from([1, 2, 3])` adds:",
+    "options": [
+      "Multiple nodes at once",
+      "Nodes from another graph",
+      "A path of nodes",
+      "A cycle of nodes"
+    ],
+    "answer": "Multiple nodes at once",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "The 'Principle of Proximity' in Gestalt psychology suggests:",
+    "options": [
+      "Things that are near each other seem to be grouped together",
+      "Things that are similar seem to be grouped together",
+      "Things that move together seem to be grouped together",
+      "Things that are enclosed seem to be grouped together"
+    ],
+    "answer": "Things that are near each other seem to be grouped together",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Matplotlib, `plt.tight_layout()` is used to:",
+    "options": [
+      "Automatically adjust subplot parameters to give specified padding",
+      "Make the plot smaller",
+      "Remove all whitespace",
+      "Align the title"
+    ],
+    "answer": "Automatically adjust subplot parameters to give specified padding",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Dash component is used to display a static image?",
+    "options": [
+      "html.Img",
+      "dcc.Image",
+      "dcc.Picture",
+      "html.Picture"
+    ],
+    "answer": "html.Img",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Seaborn, `sns.jointplot` displays:",
+    "options": [
+      "A bivariate relationship and univariate distributions",
+      "A 3D plot",
+      "A time series",
+      "A network graph"
+    ],
+    "answer": "A bivariate relationship and univariate distributions",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Plotly Express function creates a bar chart?",
+    "options": [
+      "px.bar",
+      "px.column",
+      "px.histogram",
+      "px.barchart"
+    ],
+    "answer": "px.bar",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In NetworkX, the 'Diameter' is defined as:",
+    "options": [
+      "The maximum eccentricity (longest shortest path between any pair of nodes)",
+      "The average path length",
+      "The number of edges",
+      "The radius of the graph"
+    ],
+    "answer": "The maximum eccentricity (longest shortest path between any pair of nodes)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Bokeh glyph draws a simple line?",
+    "options": [
+      "line",
+      "curve",
+      "segment",
+      "ray"
+    ],
+    "answer": "line",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Tufte's 'Data-Ink Ratio' suggests maximizing:",
+    "options": [
+      "Data-Ink / Total-Ink",
+      "Total-Ink / Data-Ink",
+      "Color-Ink / Black-Ink",
+      "Text-Ink / Image-Ink"
+    ],
+    "answer": "Data-Ink / Total-Ink",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Matplotlib, `ax.legend(loc='upper right')` places the legend in the:",
+    "options": [
+      "Top right corner",
+      "Top left corner",
+      "Bottom right corner",
+      "Center"
+    ],
+    "answer": "Top right corner",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Dash component allows users to input multiple lines of text?",
+    "options": [
+      "dcc.Textarea",
+      "dcc.Input(type='text')",
+      "dcc.TextBox",
+      "html.TextArea"
+    ],
+    "answer": "dcc.Textarea",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Seaborn, `hue` argument allows you to:",
+    "options": [
+      "Color code data points based on a variable",
+      "Change the background color",
+      "Set the transparency",
+      "Change the marker shape"
+    ],
+    "answer": "Color code data points based on a variable",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which file format uses XML to describe graph structures?",
+    "options": [
+      "GraphML",
+      "GML",
+      "Pajek",
+      "EdgeList"
+    ],
+    "answer": "GraphML",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "A 'Stacked Bar Chart' is best for showing:",
+    "options": [
+      "The total amount and the proportion of sub-groups",
+      "Trends over time",
+      "Distribution of a single variable",
+      "Correlation between two variables"
+    ],
+    "answer": "The total amount and the proportion of sub-groups",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Matplotlib, `plt.show()` is used to:",
+    "options": [
+      "Display the active figure",
+      "Save the figure",
+      "Create a new figure",
+      "Clear the figure"
+    ],
+    "answer": "Display the active figure",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Dash callback Output property handles the visible content of a Div?",
+    "options": [
+      "children",
+      "value",
+      "content",
+      "text"
+    ],
+    "answer": "children",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Seaborn, `sns.boxplot` shows:",
+    "options": [
+      "Median, quartiles, and outliers",
+      "Mean and standard deviation",
+      "Mode and range",
+      "Frequency distribution"
+    ],
+    "answer": "Median, quartiles, and outliers",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Bokeh tool allows zooming via the mouse wheel?",
+    "options": [
+      "WheelZoomTool",
+      "ZoomTool",
+      "ScrollZoom",
+      "BoxZoomTool"
+    ],
+    "answer": "WheelZoomTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In NetworkX, `nx.shortest_path_length(G, source, target)` returns:",
+    "options": [
+      "The length (number of edges or sum of weights) of the shortest path",
+      "The path itself as a list of nodes",
+      "A boolean if a path exists",
+      "The diameter"
+    ],
+    "answer": "The length (number of edges or sum of weights) of the shortest path",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Matplotlib colormap is 'Perceptually Uniform' and often recommended?",
+    "options": [
+      "Viridis",
+      "Jet",
+      "Rainbow",
+      "HSV"
+    ],
+    "answer": "Viridis",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Plotly Express, `facet_row` is used to:",
+    "options": [
+      "Create subplots in separate rows based on a categorical variable",
+      "Color the rows",
+      "Filter data by row",
+      "Add a row to the dataframe"
+    ],
+    "answer": "Create subplots in separate rows based on a categorical variable",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Dash component allows picking a date from a calendar?",
+    "options": [
+      "dcc.DatePickerSingle",
+      "dcc.Calendar",
+      "html.Date",
+      "dcc.InputDate"
+    ],
+    "answer": "dcc.DatePickerSingle",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In Seaborn, `sns.violinplot` combines features of:",
+    "options": [
+      "Box plot and KDE plot",
+      "Scatter plot and Histogram",
+      "Bar chart and Line chart",
+      "Heatmap and Cluster map"
+    ],
+    "answer": "Box plot and KDE plot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "In NetworkX, a 'Directed Graph' is represented by the class:",
+    "options": [
+      "nx.DiGraph",
+      "nx.Graph",
+      "nx.MultiGraph",
+      "nx.Directed"
+    ],
+    "answer": "nx.DiGraph",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 08",
+    "question": "Which Plotly function writes an image file (e.g., PNG, JPEG)?",
+    "options": [
+      "fig.write_image()",
+      "fig.save_image()",
+      "plotly.export()",
+      "fig.to_file()"
+    ],
+    "answer": "fig.write_image()",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 10",
+    "question": "Which visual phenomenon occurs when high-frequency repetitive patterns (like grid lines) interfere with the pixel grid, creating distracting artifacts?",
+    "options": [
+      "Moiré patterns",
+      "Change Blindness",
+      "Optical Illusions",
+      "Color Banding"
+    ],
+    "answer": "Moiré patterns",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Matplotlib, to highlight a specific region of the x-axis with a colored rectangle, use:",
+    "options": [
+      "plt.axvspan()",
+      "plt.axhspan()",
+      "plt.fill_region()",
+      "plt.highlight_x()"
+    ],
+    "answer": "plt.axvspan()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which parameter in `sns.pairplot` determines the type of plot drawn on the diagonal axes?",
+    "options": [
+      "diag_kind",
+      "diagonal",
+      "kind",
+      "diag_type"
+    ],
+    "answer": "diag_kind",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Plotly, how do you add a text annotation to a specific point on the chart?",
+    "options": [
+      "fig.add_annotation()",
+      "fig.add_text()",
+      "fig.update_layout(text=...)",
+      "fig.annotate()"
+    ],
+    "answer": "fig.add_annotation()",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Dash component allows you to render Markdown text (headers, lists, bold, etc.) directly?",
+    "options": [
+      "dcc.Markdown",
+      "html.Markdown",
+      "dcc.Text",
+      "html.P"
+    ],
+    "answer": "dcc.Markdown",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In NetworkX, `nx.radius(G)` calculates:",
+    "options": [
+      "The minimum eccentricity in the graph",
+      "The maximum eccentricity",
+      "The average degree",
+      "The circumference"
+    ],
+    "answer": "The minimum eccentricity in the graph",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Matplotlib function allows you to apply a pre-defined style (e.g., 'ggplot', 'seaborn') to your plots?",
+    "options": [
+      "plt.style.use()",
+      "plt.set_style()",
+      "plt.theme()",
+      "plt.apply_style()"
+    ],
+    "answer": "plt.style.use()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Seaborn's `heatmap`, the `center` argument is useful for:",
+    "options": [
+      "Centering the colormap at a specific value (e.g., 0 for diverging data)",
+      "Centering the text in cells",
+      "Aligning the heatmap",
+      "Cropping the data"
+    ],
+    "answer": "Centering the colormap at a specific value (e.g., 0 for diverging data)",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which command accesses the current theme in Bokeh?",
+    "options": [
+      "curdoc().theme",
+      "bokeh.theme",
+      "p.theme",
+      "get_theme()"
+    ],
+    "answer": "curdoc().theme",
+    "difficulty": "Hard",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Graph Theory, a 'Bridge' is an edge whose removal:",
+    "options": [
+      "Increases the number of connected components (disconnects the graph)",
+      "Decreases the diameter",
+      "Creates a cycle",
+      "Has zero weight"
+    ],
+    "answer": "Increases the number of connected components (disconnects the graph)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "What is 'Change Blindness' in visualization?",
+    "options": [
+      "The failure to notice a significant change in a visual stimulus",
+      "Color blindness",
+      "The inability to see small fonts",
+      "Blurry vision"
+    ],
+    "answer": "The failure to notice a significant change in a visual stimulus",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Matplotlib, the `zorder` parameter controls:",
+    "options": [
+      "The drawing order of artists (which elements are on top)",
+      "The zoom level",
+      "The transparency",
+      "The color intensity"
+    ],
+    "answer": "The drawing order of artists (which elements are on top)",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Dash component property enables a file download when clicked?",
+    "options": [
+      "dcc.Download",
+      "dcc.Link",
+      "html.A(download=...)",
+      "dcc.File"
+    ],
+    "answer": "dcc.Download",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In `sns.stripplot`, setting `dodge=True` when `hue` is used will:",
+    "options": [
+      "Separate the strips for different hue categories so they don't overlap",
+      "Merge the points",
+      "Randomize the points",
+      "Hide the hue"
+    ],
+    "answer": "Separate the strips for different hue categories so they don't overlap",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In NetworkX, `G.subgraph(nodes)` creates:",
+    "options": [
+      "A graph containing only the specified nodes and edges between them",
+      "A copy of the full graph",
+      "A list of subgraphs",
+      "A graph with nodes removed"
+    ],
+    "answer": "A graph containing only the specified nodes and edges between them",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which color palette is best for data that has no inherent order (e.g., countries, fruit types)?",
+    "options": [
+      "Qualitative",
+      "Sequential",
+      "Diverging",
+      "Continuous"
+    ],
+    "answer": "Qualitative",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Matplotlib, `plt.xkcd()` enables:",
+    "options": [
+      "A sketch-style drawing mode resembling XKCD comics",
+      "High-resolution plotting",
+      "3D plotting",
+      "A specific color scheme"
+    ],
+    "answer": "A sketch-style drawing mode resembling XKCD comics",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Dash property allows storing data on the client side for the duration of the browser session?",
+    "options": [
+      "storage_type='session'",
+      "storage_type='local'",
+      "storage_type='memory'",
+      "storage_type='cookie'"
+    ],
+    "answer": "storage_type='session'",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Seaborn, which function sets the context parameters (font size, line width) for different mediums (e.g., 'paper', 'poster')?",
+    "options": [
+      "sns.set_context()",
+      "sns.set_style()",
+      "sns.set_theme()",
+      "sns.set_param()"
+    ],
+    "answer": "sns.set_context()",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which layout in Plotly allows you to control the behavior of tooltips (e.g., showing x, y, or closest point)?",
+    "options": [
+      "hovermode",
+      "tooltip_mode",
+      "select_mode",
+      "mouse_mode"
+    ],
+    "answer": "hovermode",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Fitts's Law in UI/UX and dashboard design relates to:",
+    "options": [
+      "The time required to rapidly move to a target area is a function of the ratio between the distance to the target and the width of the target",
+      "The time it takes to make a decision",
+      "The number of items a human can remember",
+      "The contrast ratio of colors"
+    ],
+    "answer": "The time required to rapidly move to a target area is a function of the ratio between the distance to the target and the width of the target",
+    "difficulty": "Hard",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Matplotlib, `plt.ioff()` is used to:",
+    "options": [
+      "Turn off interactive mode",
+      "Turn on interactive mode",
+      "Clear the figure",
+      "Turn off the display"
+    ],
+    "answer": "Turn off interactive mode",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Bokeh interaction policy allows clicking a legend item to hide/show the corresponding data?",
+    "options": [
+      "p.legend.click_policy = 'hide'",
+      "p.legend.interaction = 'click'",
+      "p.legend.visible = 'toggle'",
+      "p.legend.behavior = 'mute'"
+    ],
+    "answer": "p.legend.click_policy = 'hide'",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In NetworkX, the `nx.is_isomorphic(G1, G2)` function checks if:",
+    "options": [
+      "Two graphs have identical structure (topology) regardless of node labels",
+      "Two graphs are identical in labels and structure",
+      "Two graphs are connected",
+      "Two graphs are trees"
+    ],
+    "answer": "Two graphs have identical structure (topology) regardless of node labels",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Seaborn, `row_order` and `col_order` are parameters used in `sns.catplot` or `sns.relplot` to:",
+    "options": [
+      "Specify the order of the faceted subplots",
+      "Sort the data within the plots",
+      "Order the hue variable",
+      "Order the axis ticks"
+    ],
+    "answer": "Specify the order of the faceted subplots",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Dash library allows creating complex, interactive data tables with sorting and filtering?",
+    "options": [
+      "dash_table",
+      "dcc.Table",
+      "html.Table",
+      "dash_grid"
+    ],
+    "answer": "dash_table",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Plotly, `fig.data` returns:",
+    "options": [
+      "A tuple of all trace objects in the figure",
+      "The raw dataframe",
+      "The layout dictionary",
+      "The JSON string"
+    ],
+    "answer": "A tuple of all trace objects in the figure",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "To get a colormap object in Matplotlib by name, use:",
+    "options": [
+      "plt.get_cmap('name')",
+      "plt.colormap('name')",
+      "plt.set_cmap('name')",
+      "plt.map('name')"
+    ],
+    "answer": "plt.get_cmap('name')",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Weber's Law states that:",
+    "options": [
+      "The just-noticeable difference between two stimuli is proportional to the magnitude of the stimuli",
+      "Reaction time increases with the number of choices",
+      "Data should be minimized",
+      "Colors should be distinct"
+    ],
+    "answer": "The just-noticeable difference between two stimuli is proportional to the magnitude of the stimuli",
+    "difficulty": "Hard",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In NetworkX, which format represents a graph as a dictionary of dictionaries (or lists) where keys are nodes and values are neighbors?",
+    "options": [
+      "Adjacency List/Dictionary",
+      "Edge List",
+      "Adjacency Matrix",
+      "Incidence Matrix"
+    ],
+    "answer": "Adjacency List/Dictionary",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Bokeh function is used to arrange a grid of plots?",
+    "options": [
+      "gridplot()",
+      "layout()",
+      "grid()",
+      "arrange()"
+    ],
+    "answer": "gridplot()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Seaborn's `FacetGrid` or `relplot`, the `height` and `aspect` parameters control:",
+    "options": [
+      "The size of each facet (subplot)",
+      "The resolution",
+      "The font size",
+      "The color range"
+    ],
+    "answer": "The size of each facet (subplot)",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Matplotlib, to create a secondary y-axis that shares the x-axis, use:",
+    "options": [
+      "ax.twinx()",
+      "ax.secondary_y()",
+      "ax.sharex()",
+      "ax.dual_axis()"
+    ],
+    "answer": "ax.twinx()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which object in Dash contains the IDs of the components that triggered the callback?",
+    "options": [
+      "dash.callback_context",
+      "dash.trigger",
+      "dash.event",
+      "dash.input"
+    ],
+    "answer": "dash.callback_context",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Plotly Express function creates a ternary plot (triangle plot for 3 variables summing to a constant)?",
+    "options": [
+      "px.scatter_ternary",
+      "px.triangle",
+      "px.scatter_triangle",
+      "px.ternary"
+    ],
+    "answer": "px.scatter_ternary",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In Matplotlib, `sharey=True` in `plt.subplots()` ensures:",
+    "options": [
+      "All subplots share the same y-axis scale and limits",
+      "All subplots share the x-axis",
+      "Subplots overlap",
+      "Y-axis is hidden"
+    ],
+    "answer": "All subplots share the same y-axis scale and limits",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "In NetworkX, `nx.info(G)` provides:",
+    "options": [
+      "A summary of the graph (number of nodes, edges, type)",
+      "The full adjacency matrix",
+      "A drawing of the graph",
+      "The shortest path"
+    ],
+    "answer": "A summary of the graph (number of nodes, edges, type)",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "The `ci` parameter in Seaborn (now deprecated in favor of `errorbar`) stood for:",
+    "options": [
+      "Confidence Interval",
+      "Color Intensity",
+      "Central Index",
+      "Circle Indicator"
+    ],
+    "answer": "Confidence Interval",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Dash component creates a tabbed container?",
+    "options": [
+      "dcc.Tabs",
+      "html.Tabs",
+      "dcc.Container",
+      "dcc.Page"
+    ],
+    "answer": "dcc.Tabs",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 10",
+    "question": "Which Bokeh tool allows you to hover over data points to see details?",
+    "options": [
+      "HoverTool",
+      "Tooltip",
+      "InfoTool",
+      "Inspect"
+    ],
+    "answer": "HoverTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  }
+]

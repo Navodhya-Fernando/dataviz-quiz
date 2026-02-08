@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 03",
+    "question": "Which of the following is considered the least accurate visual channel for encoding quantitative data?",
+    "options": [
+      "Position along a common scale",
+      "Length",
+      "Color Hue",
+      "Area"
+    ],
+    "answer": "Color Hue",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Matplotlib, which function is used to add a vertical line across the axes?",
+    "options": [
+      "plt.axvline()",
+      "plt.vline()",
+      "plt.add_line(vertical=True)",
+      "plt.plot_vertical()"
+    ],
+    "answer": "plt.axvline()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Seaborn function creates a categorical scatter plot where the points are adjusted (jittered) only along the categorical axis so they don't overlap?",
+    "options": [
+      "sns.stripplot",
+      "sns.swarmplot",
+      "sns.jitterplot",
+      "sns.pointplot"
+    ],
+    "answer": "sns.swarmplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Plotly Express, how do you create an animation over a time variable?",
+    "options": [
+      "Using the `animation_frame` argument",
+      "Using the `time_series` argument",
+      "Using `px.animate()` function",
+      "By creating a loop in Python"
+    ],
+    "answer": "Using the `animation_frame` argument",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Dash component is best suited for displaying markdown-formatted text?",
+    "options": [
+      "html.P",
+      "dcc.Text",
+      "dcc.Markdown",
+      "html.Div"
+    ],
+    "answer": "dcc.Markdown",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In NetworkX, the 'Clustering Coefficient' of a node measures:",
+    "options": [
+      "The number of triangles the node is part of relative to the number of possible triangles",
+      "The average distance to all other nodes",
+      "The number of distinct communities in the graph",
+      "The strength of the node's connections"
+    ],
+    "answer": "The number of triangles the node is part of relative to the number of possible triangles",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "What is the purpose of `plt.legend()` in Matplotlib?",
+    "options": [
+      "To add a title to the plot",
+      "To add labels to the axes",
+      "To describe the elements of the graph using labeled handles",
+      "To save the figure"
+    ],
+    "answer": "To describe the elements of the graph using labeled handles",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Seaborn function allows you to set the aesthetic style of the plots (e.g., 'whitegrid', 'darkgrid')?",
+    "options": [
+      "sns.set_style()",
+      "sns.set_theme()",
+      "sns.style()",
+      "sns.configure()"
+    ],
+    "answer": "sns.set_style()",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Bokeh, `output_notebook()` is used to:",
+    "options": [
+      "Save the plot as a Jupyter Notebook file",
+      "Display the plot inline within a Jupyter Notebook cell",
+      "Export the plot to a Python script",
+      "Start a Bokeh server"
+    ],
+    "answer": "Display the plot inline within a Jupyter Notebook cell",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which centrality measure assigns relative scores to all nodes in the network based on the concept that connections to high-scoring nodes contribute more to the score of the node in question?",
+    "options": [
+      "Degree Centrality",
+      "Closeness Centrality",
+      "Eigenvector Centrality",
+      "Betweenness Centrality"
+    ],
+    "answer": "Eigenvector Centrality",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "What defines a 'Diverging' colormap?",
+    "options": [
+      "It varies from light to dark in a single hue",
+      "It has a neutral middle value and varies to two different colors at the extremes",
+      "It uses a random set of colors",
+      "It is designed for categorical data"
+    ],
+    "answer": "It has a neutral middle value and varies to two different colors at the extremes",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Matplotlib, how do you add a grid to the background of a plot?",
+    "options": [
+      "plt.grid(True)",
+      "plt.show_grid()",
+      "plt.background(grid=True)",
+      "ax.draw_grid()"
+    ],
+    "answer": "plt.grid(True)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Plotly chart type is used to visualize hierarchical data using nested rectangles?",
+    "options": [
+      "Sunburst Chart",
+      "Treemap",
+      "Scatter Matrix",
+      "Funnel Chart"
+    ],
+    "answer": "Treemap",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "The `dash_core_components.Interval` component is used to:",
+    "options": [
+      "Create a slider for selecting intervals",
+      "Trigger a callback periodically at a set time interval",
+      "Measure the time taken by a callback",
+      "Create a countdown timer"
+    ],
+    "answer": "Trigger a callback periodically at a set time interval",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Seaborn, `sns.countplot()` is equivalent to:",
+    "options": [
+      "A histogram for categorical variables showing the count of observations",
+      "A scatter plot of counts",
+      "A line plot of frequency",
+      "A box plot of categories"
+    ],
+    "answer": "A histogram for categorical variables showing the count of observations",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "To add a new node 'A' to a NetworkX graph `G`, use:",
+    "options": [
+      "G.add_node('A')",
+      "G.insert_node('A')",
+      "G.create_node('A')",
+      "G.append('A')"
+    ],
+    "answer": "G.add_node('A')",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which concept suggests that human short-term memory can only hold about 7 (plus or minus 2) items at once, impacting dashboard design?",
+    "options": [
+      "Miller's Law",
+      "Fitts's Law",
+      "Hick's Law",
+      "Weber's Law"
+    ],
+    "answer": "Miller's Law",
+    "difficulty": "Hard",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Matplotlib, `plt.scatter(x, y, s=area)` uses the `s` parameter to control:",
+    "options": [
+      "The shape of the markers",
+      "The size of the markers",
+      "The style of the markers",
+      "The stroke width"
+    ],
+    "answer": "The size of the markers",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Dash component property typically receives the result of a callback function?",
+    "options": [
+      "Input",
+      "Output",
+      "State",
+      "Event"
+    ],
+    "answer": "Output",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "What is the primary use of `sns.clustermap()`?",
+    "options": [
+      "To cluster data points on a map",
+      "To plot a matrix dataset as a hierarchically-clustered heatmap",
+      "To group scatter plot points",
+      "To create a 3D cluster plot"
+    ],
+    "answer": "To plot a matrix dataset as a hierarchically-clustered heatmap",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Plotly, `fig.show()` essentially does what?",
+    "options": [
+      "Saves the figure to disk",
+      "Renders the interactive figure in the browser or notebook",
+      "Prints the JSON representation of the figure",
+      "Validates the figure data"
+    ],
+    "answer": "Renders the interactive figure in the browser or notebook",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In NetworkX, an edge with a specific numerical value assigned to it is called a:",
+    "options": [
+      "Directed edge",
+      "Weighted edge",
+      "Multi-edge",
+      "Self-loop"
+    ],
+    "answer": "Weighted edge",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Bokeh glyph is used to draw a simple line connecting points?",
+    "options": [
+      "p.line()",
+      "p.curve()",
+      "p.connect()",
+      "p.draw_line()"
+    ],
+    "answer": "p.line()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "What is 'Overplotting' in scatter plots?",
+    "options": [
+      "When the plot is too large for the screen",
+      "When too many data points overlap, making it difficult to see the density or individual points",
+      "When the axes ranges are too wide",
+      "When too many colors are used"
+    ],
+    "answer": "When too many data points overlap, making it difficult to see the density or individual points",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Matplotlib method allows sharing the x-axis between subplots?",
+    "options": [
+      "sharex=True",
+      "link_axis='x'",
+      "common_x=True",
+      "join_x=True"
+    ],
+    "answer": "sharex=True",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Dash, the `dcc.Store` component is used for:",
+    "options": [
+      "Storing data in the browser's memory (local, session, or memory)",
+      "Storing files on the server",
+      "Storing the layout configuration",
+      "Caching images"
+    ],
+    "answer": "Storing data in the browser's memory (local, session, or memory)",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Seaborn function is used to add a regression line to a scatter plot?",
+    "options": [
+      "sns.regplot",
+      "sns.lineplot",
+      "sns.fitplot",
+      "sns.trendline"
+    ],
+    "answer": "sns.regplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In NetworkX, `nx.connected_components(G)` returns:",
+    "options": [
+      "A list of all nodes in the graph",
+      "A generator of sets of nodes, where each set represents a connected component",
+      "The number of edges in the graph",
+      "The path length between all pairs"
+    ],
+    "answer": "A generator of sets of nodes, where each set represents a connected component",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which Plotly object is effectively a dictionary containing the data and layout configuration?",
+    "options": [
+      "The Figure object",
+      "The Trace object",
+      "The Config object",
+      "The Canvas object"
+    ],
+    "answer": "The Figure object",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "The 'Spaghetti Plot' is a term used to describe:",
+    "options": [
+      "A line chart with too many overlapping lines, making it unreadable",
+      "A plot that uses curved lines instead of straight ones",
+      "A 3D mesh plot",
+      "A network graph with no structure"
+    ],
+    "answer": "A line chart with too many overlapping lines, making it unreadable",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Matplotlib, `plt.annotate()` is used to:",
+    "options": [
+      "Add a title",
+      "Add text to a point with an optional arrow pointing to it",
+      "Draw a legend",
+      "Create a footnote"
+    ],
+    "answer": "Add text to a point with an optional arrow pointing to it",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which argument in Dash's `@app.callback` allows a callback to be triggered by multiple inputs?",
+    "options": [
+      "It supports a list of Input objects",
+      "multi=True",
+      "trigger='all'",
+      "inputs=[...]"
+    ],
+    "answer": "It supports a list of Input objects",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "When using `sns.heatmap`, what does the `annot` parameter do?",
+    "options": [
+      "Adds a title to the heatmap",
+      "Writes the data value in each cell",
+      "Adds tooltips",
+      "Changes the color palette"
+    ],
+    "answer": "Writes the data value in each cell",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which NetworkX function calculates the shortest path between a source and a target node?",
+    "options": [
+      "nx.shortest_path()",
+      "nx.find_path()",
+      "nx.calc_path()",
+      "nx.path()"
+    ],
+    "answer": "nx.shortest_path()",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Plotly, what is a 'Trace'?",
+    "options": [
+      "A single set of data and the specifications for how to visualize it (e.g., a line, a set of bars)",
+      "The history of user interactions",
+      "The log of errors",
+      "The background grid"
+    ],
+    "answer": "A single set of data and the specifications for how to visualize it (e.g., a line, a set of bars)",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which of the following is a 'Qualitative' (Categorical) colormap in Matplotlib?",
+    "options": [
+      "Set1",
+      "Viridis",
+      "Plasma",
+      "Inferno"
+    ],
+    "answer": "Set1",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Dash, the `html.Div` component's `children` property can accept:",
+    "options": [
+      "Only a string",
+      "Only another Dash component",
+      "A string, a number, a single component, or a list of components",
+      "Only HTML code"
+    ],
+    "answer": "A string, a number, a single component, or a list of components",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "The `col_wrap` parameter in `sns.FacetGrid` is used to:",
+    "options": [
+      "Wrap text labels",
+      "Limit the number of columns in the grid layout and wrap the rest to the next row",
+      "Wrap the legend",
+      "Change the color palette"
+    ],
+    "answer": "Limit the number of columns in the grid layout and wrap the rest to the next row",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "Which file format is commonly supported by NetworkX for reading and writing graph data?",
+    "options": [
+      "GraphML",
+      "MP3",
+      "JPEG",
+      "WAV"
+    ],
+    "answer": "GraphML",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 03",
+    "question": "In Bokeh, what is the primary purpose of the `figure()` function?",
+    "options": [
+      "To calculate statistics",
+      "To create a new plot object onto which glyphs can be added",
+      "To display the plot",
+      "To save the plot"
+    ],
+    "answer": "To create a new plot object onto which glyphs can be added",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  }
+]

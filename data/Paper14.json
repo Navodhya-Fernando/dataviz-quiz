@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 14",
+    "question": "Which chart type is most appropriate for visualizing the correlation between two continuous variables?",
+    "options": [
+      "Scatter Plot",
+      "Pie Chart",
+      "Bar Chart",
+      "Tree Map"
+    ],
+    "answer": "Scatter Plot",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, to create a legend with a specific title, you can use:",
+    "options": [
+      "plt.legend(title='My Title')",
+      "plt.title_legend('My Title')",
+      "plt.set_legend_title('My Title')",
+      "ax.legend_title('My Title')"
+    ],
+    "answer": "plt.legend(title='My Title')",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Seaborn function sets the aesthetic style of the plots (e.g., 'darkgrid', 'whitegrid')?",
+    "options": [
+      "sns.set_style()",
+      "sns.set_theme()",
+      "sns.style()",
+      "sns.set_grid()"
+    ],
+    "answer": "sns.set_style()",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Plotly, `fig.show()` is used to:",
+    "options": [
+      "Render the interactive figure in the output cell",
+      "Save the figure",
+      "Print the figure data",
+      "Clear the figure"
+    ],
+    "answer": "Render the interactive figure in the output cell",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which property of `dcc.Interval` in Dash tracks how many times the interval has passed?",
+    "options": [
+      "n_intervals",
+      "n_clicks",
+      "count",
+      "times"
+    ],
+    "answer": "n_intervals",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In NetworkX, the density of a graph is 1 if:",
+    "options": [
+      "The graph is complete (all possible edges exist)",
+      "The graph has no edges",
+      "The graph is a tree",
+      "The graph is disconnected"
+    ],
+    "answer": "The graph is complete (all possible edges exist)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, `ax.set_xlabel('Time')` sets:",
+    "options": [
+      "The label for the x-axis",
+      "The title of the plot",
+      "The x-axis limits",
+      "The x-axis ticks"
+    ],
+    "answer": "The label for the x-axis",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Seaborn function is a newer alternative to `distplot` for plotting univariate histograms?",
+    "options": [
+      "sns.histplot",
+      "sns.barplot",
+      "sns.kdeplot",
+      "sns.rugplot"
+    ],
+    "answer": "sns.histplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Bokeh glyph creates vertical bars?",
+    "options": [
+      "p.vbar()",
+      "p.bar()",
+      "p.rect()",
+      "p.column()"
+    ],
+    "answer": "p.vbar()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "An 'Adjacency Matrix' for a graph with N nodes is of size:",
+    "options": [
+      "N x N",
+      "N x (N-1)",
+      "2N",
+      "N x E (Edges)"
+    ],
+    "answer": "N x N",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "For nominal (categorical) data, which visual attribute is most effective?",
+    "options": [
+      "Color Hue",
+      "Color Saturation",
+      "Size",
+      "Slope"
+    ],
+    "answer": "Color Hue",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, `plt.grid(True)`:",
+    "options": [
+      "Enables grid lines on the plot",
+      "Creates a grid of subplots",
+      "Aligns data to a grid",
+      "Hides the grid"
+    ],
+    "answer": "Enables grid lines on the plot",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Dash, the `children` property of `html.Div` can accept:",
+    "options": [
+      "A string, a number, a component, or a list of components",
+      "Only text strings",
+      "Only other Divs",
+      "Only graphs"
+    ],
+    "answer": "A string, a number, a component, or a list of components",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Seaborn's `FacetGrid`, `col_wrap` is used to:",
+    "options": [
+      "Wrap columns to a new row after a specified number",
+      "Wrap text labels",
+      "Combine columns",
+      "Delete columns"
+    ],
+    "answer": "Wrap columns to a new row after a specified number",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Plotly Express function creates a box plot?",
+    "options": [
+      "px.box",
+      "px.boxplot",
+      "px.catbox",
+      "px.whiskers"
+    ],
+    "answer": "px.box",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In graph theory, a 'Path' is:",
+    "options": [
+      "A sequence of edges which connects a sequence of vertices",
+      "A single edge",
+      "A disconnected component",
+      "A node with degree 0"
+    ],
+    "answer": "A sequence of edges which connects a sequence of vertices",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, the `alpha` parameter controls:",
+    "options": [
+      "Transparency (0 is transparent, 1 is opaque)",
+      "Line width",
+      "Marker size",
+      "Color intensity"
+    ],
+    "answer": "Transparency (0 is transparent, 1 is opaque)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Seaborn function displays a bivariate relationship with marginal distributions?",
+    "options": [
+      "sns.jointplot",
+      "sns.pairplot",
+      "sns.relplot",
+      "sns.catplot"
+    ],
+    "answer": "sns.jointplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Bokeh, `ColumnDataSource` is primarily used to:",
+    "options": [
+      "Share data between plots and widgets to enable linking",
+      "Define the column layout",
+      "Format columns",
+      "Sort data"
+    ],
+    "answer": "Share data between plots and widgets to enable linking",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Tufte's concept of 'Chartjunk' refers to:",
+    "options": [
+      "Visual elements in a chart that are not necessary to comprehend the information",
+      "Broken charts",
+      "Misleading axes",
+      "Low resolution images"
+    ],
+    "answer": "Visual elements in a chart that are not necessary to comprehend the information",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, `plt.figure(figsize=(10, 6))` sets:",
+    "options": [
+      "The width to 10 inches and height to 6 inches",
+      "The resolution",
+      "The aspect ratio",
+      "The margins"
+    ],
+    "answer": "The width to 10 inches and height to 6 inches",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Dash component creates a slider control?",
+    "options": [
+      "dcc.Slider",
+      "dcc.RangeSlider",
+      "html.Input(type='range')",
+      "dcc.Scrollbar"
+    ],
+    "answer": "dcc.Slider",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Seaborn, `sns.catplot(kind='count')` creates:",
+    "options": [
+      "A bar chart showing the count of observations in each category",
+      "A scatter plot",
+      "A box plot",
+      "A violin plot"
+    ],
+    "answer": "A bar chart showing the count of observations in each category",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In NetworkX, a 'Connected Component' is:",
+    "options": [
+      "A subgraph where every node is reachable from every other node",
+      "A single node",
+      "A fully connected graph",
+      "A directed cycle"
+    ],
+    "answer": "A subgraph where every node is reachable from every other node",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Plotly Express, the `hover_data` argument is used to:",
+    "options": [
+      "Add extra information to the tooltip",
+      "Hide the tooltip",
+      "Change the hover color",
+      "Filter data"
+    ],
+    "answer": "Add extra information to the tooltip",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, `ax.twinx()` creates:",
+    "options": [
+      "A secondary y-axis sharing the same x-axis",
+      "A secondary x-axis",
+      "A duplicate plot",
+      "A shared legend"
+    ],
+    "answer": "A secondary y-axis sharing the same x-axis",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "If a Dash callback has multiple outputs, it must return:",
+    "options": [
+      "A tuple or list of values matching the number of outputs",
+      "A dictionary",
+      "A single string",
+      "None"
+    ],
+    "answer": "A tuple or list of values matching the number of outputs",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Seaborn's `heatmap`, the `cmap` parameter controls:",
+    "options": [
+      "The color mapping (colormap)",
+      "The cell size",
+      "The annotations",
+      "The axis labels"
+    ],
+    "answer": "The color mapping (colormap)",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Bokeh glyph draws a line connecting points?",
+    "options": [
+      "p.line()",
+      "p.connect()",
+      "p.curve()",
+      "p.trace()"
+    ],
+    "answer": "p.line()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "The concept of 'Small Multiples' involves:",
+    "options": [
+      "A series of similar graphs using the same scale/axes for comparison",
+      "Using small icons",
+      "Plotting only small values",
+      "Using thumbnails"
+    ],
+    "answer": "A series of similar graphs using the same scale/axes for comparison",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, `plt.xticks(rotation=45)` is used to:",
+    "options": [
+      "Rotate the x-axis tick labels by 45 degrees",
+      "Rotate the plot",
+      "Rotate the title",
+      "Rotate the y-axis"
+    ],
+    "answer": "Rotate the x-axis tick labels by 45 degrees",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Dash component is best for storing intermediate data in the browser?",
+    "options": [
+      "dcc.Store",
+      "dcc.Cache",
+      "html.Div(hidden=True)",
+      "dcc.Variable"
+    ],
+    "answer": "dcc.Store",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Seaborn, `sns.lmplot` draws:",
+    "options": [
+      "A scatter plot with a regression line",
+      "A line plot",
+      "A bar chart",
+      "A heatmap"
+    ],
+    "answer": "A scatter plot with a regression line",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "The 'Degree Distribution' of a network is:",
+    "options": [
+      "The probability distribution of degrees over the entire network",
+      "The average degree",
+      "The sum of degrees",
+      "The maximum degree"
+    ],
+    "answer": "The probability distribution of degrees over the entire network",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Plotly Express function creates a pie chart?",
+    "options": [
+      "px.pie",
+      "px.circle",
+      "px.donut",
+      "px.sector"
+    ],
+    "answer": "px.pie",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Matplotlib, `plt.subplot(2, 2, 1)` activates:",
+    "options": [
+      "The first subplot in a 2x2 grid",
+      "The second subplot",
+      "The last subplot",
+      "The whole grid"
+    ],
+    "answer": "The first subplot in a 2x2 grid",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which parameter in Dash callbacks prevents the callback from firing on initial load?",
+    "options": [
+      "prevent_initial_call=True",
+      "initial_fire=False",
+      "load_trigger=False",
+      "startup=False"
+    ],
+    "answer": "prevent_initial_call=True",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "Which Seaborn function draws ticks along the x/y axis to show marginal distributions?",
+    "options": [
+      "sns.rugplot",
+      "sns.tickplot",
+      "sns.margplot",
+      "sns.axisplot"
+    ],
+    "answer": "sns.rugplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In NetworkX, `nx.is_directed(G)` checks if:",
+    "options": [
+      "The graph G is a directed graph",
+      "The graph is connected",
+      "The graph has cycles",
+      "The graph is a tree"
+    ],
+    "answer": "The graph G is a directed graph",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 14",
+    "question": "In Bokeh, `output_notebook()` is used to:",
+    "options": [
+      "Display plots inline within a Jupyter Notebook",
+      "Save plots to a file",
+      "Start a Bokeh server",
+      "Print HTML code"
+    ],
+    "answer": "Display plots inline within a Jupyter Notebook",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  }
+]

@@ -1,0 +1,642 @@
+[
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed01"
+    },
+    "paper": "Model Paper 01",
+    "question": "According to Edward Tufte, what is the 'Lie Factor' in data visualization?",
+    "options": [
+      "The ratio of data ink to total ink",
+      "The size of the effect shown in the graphic divided by the size of the effect in the data",
+      "The number of distorting elements in a chart",
+      "The percentage of missing data points"
+    ],
+    "answer": "The size of the effect shown in the graphic divided by the size of the effect in the data",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed02"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which of the following is a 'Pre-attentive Attribute' used in visualization?",
+    "options": [
+      "Text labels",
+      "Color hue",
+      "Grid lines",
+      "Axis titles"
+    ],
+    "answer": "Color hue",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed03"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Matplotlib, which function is used to create a figure and a set of subplots simultaneously?",
+    "options": [
+      "plt.plot()",
+      "plt.subplots()",
+      "plt.figure()",
+      "plt.show()"
+    ],
+    "answer": "plt.subplots()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed04"
+    },
+    "paper": "Model Paper 01",
+    "question": "What is the primary difference between the 'Pyplot' interface and the 'Object-Oriented' interface in Matplotlib?",
+    "options": [
+      "Pyplot is faster than Object-Oriented",
+      "Pyplot is state-based (tracks the current figure), while Object-Oriented explicitly references figure and axes objects",
+      "Object-Oriented does not support 3D plotting",
+      "Pyplot cannot save images"
+    ],
+    "answer": "Pyplot is state-based (tracks the current figure), while Object-Oriented explicitly references figure and axes objects",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed05"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which Seaborn function is best suited for visualizing the distribution of a univariate dataset along with its kernel density estimate?",
+    "options": [
+      "sns.scatterplot",
+      "sns.boxplot",
+      "sns.distplot (or sns.histplot)",
+      "sns.heatmap"
+    ],
+    "answer": "sns.distplot (or sns.histplot)",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed06"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Plotly, which module provides a high-level interface for creating charts with less code?",
+    "options": [
+      "plotly.graph_objects",
+      "plotly.express",
+      "plotly.io",
+      "plotly.figure_factory"
+    ],
+    "answer": "plotly.express",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed07"
+    },
+    "paper": "Model Paper 01",
+    "question": "What is the core component in Dash used to capture user interaction (e.g., dropdown selection)?",
+    "options": [
+      "Output",
+      "State",
+      "Input",
+      "Layout"
+    ],
+    "answer": "Input",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed08"
+    },
+    "paper": "Model Paper 01",
+    "question": "In a Dash callback, the decorator `@app.callback` requires strictly matching:",
+    "options": [
+      "The function name and the component ID",
+      "The number of Inputs/States in the decorator and the arguments in the callback function",
+      "The HTML layout and the CSS styles",
+      "The variable names and the ID strings"
+    ],
+    "answer": "The number of Inputs/States in the decorator and the arguments in the callback function",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed09"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which Python library is specifically designed for creating interactive visualizations for modern web browsers using HTML and Canvas?",
+    "options": [
+      "Matplotlib",
+      "Bokeh",
+      "Pandas",
+      "NetworkX"
+    ],
+    "answer": "Bokeh",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed10"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Network Analysis, 'Degree Centrality' is defined as:",
+    "options": [
+      "The number of edges connected to a node",
+      "The inverse of the sum of distances to all other nodes",
+      "The fraction of shortest paths that pass through a node",
+      "The number of triangles a node is part of"
+    ],
+    "answer": "The number of edges connected to a node",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed11"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which Matplotlib command is used to save the current figure to a file?",
+    "options": [
+      "plt.save()",
+      "plt.export()",
+      "plt.savefig()",
+      "plt.download()"
+    ],
+    "answer": "plt.savefig()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed12"
+    },
+    "paper": "Model Paper 01",
+    "question": "When using `plotly.graph_objects`, a figure is primarily composed of:",
+    "options": [
+      "Layers and Geoms",
+      "Data and Layout",
+      "Nodes and Edges",
+      "Inputs and Outputs"
+    ],
+    "answer": "Data and Layout",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed13"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which Dash library contains components like Dropdowns, Sliders, and Graphs?",
+    "options": [
+      "dash_html_components",
+      "dash_core_components",
+      "dash_bootstrap_components",
+      "dash_table"
+    ],
+    "answer": "dash_core_components",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed14"
+    },
+    "paper": "Model Paper 01",
+    "question": "What is the 'Data-Ink Ratio' concept introduced by Edward Tufte?",
+    "options": [
+      "The proportion of a graphic's ink devoted to the non-redundant display of data-information",
+      "The ratio of colors used to the number of data points",
+      "The amount of text relative to the amount of graphical elements",
+      "The density of data points in a scatter plot"
+    ],
+    "answer": "The proportion of a graphic's ink devoted to the non-redundant display of data-information",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed15"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Seaborn, `hue` is a parameter commonly used to:",
+    "options": [
+      "Change the background color of the plot",
+      "Group data by a categorical variable and assign different colors",
+      "Adjust the transparency of the markers",
+      "Set the title of the plot"
+    ],
+    "answer": "Group data by a categorical variable and assign different colors",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed16"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which of the following is NOT a valid geometric object (glyph) in Bokeh?",
+    "options": [
+      "circle",
+      "line",
+      "rect",
+      "barchart_3d"
+    ],
+    "answer": "barchart_3d",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed17"
+    },
+    "paper": "Model Paper 01",
+    "question": "In NetworkX, `nx.shortest_path(G, source, target)` returns:",
+    "options": [
+      "The length of the path only",
+      "A list of nodes in the shortest path",
+      "A boolean indicating if a path exists",
+      "The number of edges in the graph"
+    ],
+    "answer": "A list of nodes in the shortest path",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed18"
+    },
+    "paper": "Model Paper 01",
+    "question": "To display a Matplotlib plot inside a Jupyter Notebook without calling `plt.show()`, one often uses the magic command:",
+    "options": [
+      "%matplotlib inline",
+      "%graphics on",
+      "%plot display",
+      "%chart show"
+    ],
+    "answer": "%matplotlib inline",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed19"
+    },
+    "paper": "Model Paper 01",
+    "question": "The `dcc.Graph` component in Dash expects which property to render a figure?",
+    "options": [
+      "id",
+      "figure",
+      "data",
+      "layout"
+    ],
+    "answer": "figure",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed20"
+    },
+    "paper": "Model Paper 01",
+    "question": "In data visualization, 'Nominal' data refers to:",
+    "options": [
+      "Data that has an inherent order (e.g., Low, Medium, High)",
+      "Numerical data representing quantities",
+      "Categorical data without an intrinsic order (e.g., Apple, Banana, Cherry)",
+      "Time-series data"
+    ],
+    "answer": "Categorical data without an intrinsic order (e.g., Apple, Banana, Cherry)",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed21"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which function in Plotly Express creates a scatter plot?",
+    "options": [
+      "px.dot()",
+      "px.scatter()",
+      "px.points()",
+      "px.bubble()"
+    ],
+    "answer": "px.scatter()",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed22"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Seaborn, `sns.pairplot()` is used to:",
+    "options": [
+      "Plot pairwise relationships between variables in a dataset",
+      "Create a single scatter plot of two variables",
+      "Merge two different datasets",
+      "Visualize missing values"
+    ],
+    "answer": "Plot pairwise relationships between variables in a dataset",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed23"
+    },
+    "paper": "Model Paper 01",
+    "question": "What is the result of `fig, ax = plt.subplots(2, 2)` in Matplotlib?",
+    "options": [
+      "A figure with 2 axes arranged vertically",
+      "A figure with 2 axes arranged horizontally",
+      "A figure with 4 axes arranged in a 2x2 grid",
+      "Two separate figures each with 2 axes"
+    ],
+    "answer": "A figure with 4 axes arranged in a 2x2 grid",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed24"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Dash, if you want a callback to update multiple components, you must:",
+    "options": [
+      "Write a separate callback for each output",
+      "Return a list or tuple of values matching the order of Outputs",
+      "Use the `Global` keyword",
+      "Chain the callbacks sequentially"
+    ],
+    "answer": "Return a list or tuple of values matching the order of Outputs",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed25"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which of the following is an example of a 'Sequential' colormap?",
+    "options": [
+      "Red-Blue (diverging)",
+      "Pastel1 (qualitative)",
+      "Viridis (perceptually uniform sequential)",
+      "Rainbow (spectral)"
+    ],
+    "answer": "Viridis (perceptually uniform sequential)",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed26"
+    },
+    "paper": "Model Paper 01",
+    "question": "In NetworkX, which layout algorithm is commonly used to visualize graphs by simulating physical forces?",
+    "options": [
+      "nx.random_layout",
+      "nx.spring_layout",
+      "nx.circular_layout",
+      "nx.shell_layout"
+    ],
+    "answer": "nx.spring_layout",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed27"
+    },
+    "paper": "Model Paper 01",
+    "question": "What does the `bins` argument control in `plt.hist()`?",
+    "options": [
+      "The color of the bars",
+      "The number of intervals the data range is divided into",
+      "The transparency of the histogram",
+      "The orientation of the histogram"
+    ],
+    "answer": "The number of intervals the data range is divided into",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed28"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Bokeh, the `ColumnDataSource` is primarily used to:",
+    "options": [
+      "Configure the layout of the dashboard",
+      "Provide a shared data source for plots and widgets, enabling linking",
+      "Define the color palette",
+      "Export the plot to HTML"
+    ],
+    "answer": "Provide a shared data source for plots and widgets, enabling linking",
+    "difficulty": "Hard",
+    "topic": "Bokeh"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed29"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which parameter in `sns.heatmap` is used to display the data values in each cell?",
+    "options": [
+      "values=True",
+      "annot=True",
+      "labels=True",
+      "text=True"
+    ],
+    "answer": "annot=True",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed30"
+    },
+    "paper": "Model Paper 01",
+    "question": "The 'Gestalt Principles' in visualization help explain:",
+    "options": [
+      "How to write efficient Python code",
+      "How humans perceive patterns and group visual elements",
+      "How to calculate statistical significance",
+      "The history of computer graphics"
+    ],
+    "answer": "How humans perceive patterns and group visual elements",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed31"
+    },
+    "paper": "Model Paper 01",
+    "question": "In a box plot (box-and-whisker plot), the 'box' typically represents:",
+    "options": [
+      "The entire range of the data",
+      "The Interquartile Range (IQR) from the 25th to the 75th percentile",
+      "The standard deviation",
+      "The confidence interval"
+    ],
+    "answer": "The Interquartile Range (IQR) from the 25th to the 75th percentile",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed32"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which Dash component allows you to arrange other components in rows and columns using CSS grid-like behavior (often via Bootstrap)?",
+    "options": [
+      "dcc.Graph",
+      "html.Div",
+      "dcc.Interval",
+      "dash.Layout"
+    ],
+    "answer": "html.Div",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed33"
+    },
+    "paper": "Model Paper 01",
+    "question": "To convert a Plotly figure to a static image like PNG using Python, you might use:",
+    "options": [
+      "fig.to_image()",
+      "fig.write_image()",
+      "plotly.save_png()",
+      "fig.render()"
+    ],
+    "answer": "fig.write_image()",
+    "difficulty": "Hard",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed34"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which of the following is NOT a core principle of effective dashboard design?",
+    "options": [
+      "Clarity and Simplicity",
+      "Consistency",
+      "Maximizing Data-Ink Ratio",
+      "Using as many different bright colors as possible to attract attention"
+    ],
+    "answer": "Using as many different bright colors as possible to attract attention",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed35"
+    },
+    "paper": "Model Paper 01",
+    "question": "In Matplotlib, `ax.set_xlim([0, 10])` is used to:",
+    "options": [
+      "Set the label of the x-axis",
+      "Set the limits (range) of the x-axis",
+      "Set the scale of the x-axis to logarithmic",
+      "Hide the x-axis"
+    ],
+    "answer": "Set the limits (range) of the x-axis",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed36"
+    },
+    "paper": "Model Paper 01",
+    "question": "Betweenness Centrality measures:",
+    "options": [
+      "How many connections a node has",
+      "How often a node acts as a bridge along the shortest path between two other nodes",
+      "How close a node is to all other nodes",
+      "The importance of a node based on its neighbors' importance"
+    ],
+    "answer": "How often a node acts as a bridge along the shortest path between two other nodes",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed37"
+    },
+    "paper": "Model Paper 01",
+    "question": "What is the function of `dash.dependencies.State` in a callback?",
+    "options": [
+      "It triggers the callback whenever the component changes",
+      "It allows passing the value of a component without triggering the callback when that value changes",
+      "It outputs data to the component",
+      "It manages the session state of the user"
+    ],
+    "answer": "It allows passing the value of a component without triggering the callback when that value changes",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed38"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which Plotly Express function is best for visualizing 3D scatter plots?",
+    "options": [
+      "px.scatter_3d()",
+      "px.scatter_ternary()",
+      "px.density_contour()",
+      "px.volume()"
+    ],
+    "answer": "px.scatter_3d()",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed39"
+    },
+    "paper": "Model Paper 01",
+    "question": "In a violin plot, the width of the 'violin' at a certain value indicates:",
+    "options": [
+      "The correlation with another variable",
+      "The density or frequency of data points at that value",
+      "The cumulative sum of the data",
+      "The error margin"
+    ],
+    "answer": "The density or frequency of data points at that value",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed40"
+    },
+    "paper": "Model Paper 01",
+    "question": "Which method is used to add a title to a Plotly figure?",
+    "options": [
+      "fig.add_title()",
+      "fig.update_layout(title_text='My Title')",
+      "plt.title('My Title')",
+      "fig.set_header('My Title')"
+    ],
+    "answer": "fig.update_layout(title_text='My Title')",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  }
+]

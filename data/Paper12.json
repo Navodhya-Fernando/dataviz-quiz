@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 12",
+    "question": "Which of the following is an example of a 'Sequential' color scheme?",
+    "options": [
+      "A gradient from light blue to dark blue",
+      "Red, Green, Blue, Yellow (distinct colors)",
+      "Red to White to Blue (diverging)",
+      "Black and White only"
+    ],
+    "answer": "A gradient from light blue to dark blue",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Matplotlib, `ax.text(x, y, s)` places text `s` at position `(x, y)` in:",
+    "options": [
+      "Data coordinates (relative to the axis values)",
+      "Figure coordinates (0 to 1)",
+      "Screen pixels",
+      "Inches from the bottom left"
+    ],
+    "answer": "Data coordinates (relative to the axis values)",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Seaborn function is used to create a plot with a marginal distribution (histograms on sides) attached to a central scatter or hex plot?",
+    "options": [
+      "sns.jointplot",
+      "sns.marginalplot",
+      "sns.sideplot",
+      "sns.borderplot"
+    ],
+    "answer": "sns.jointplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Plotly, `fig.update_xaxes(range=[0, 10])` is equivalent to:",
+    "options": [
+      "Setting the x-axis limits to 0 and 10",
+      "Setting the x-axis ticks to 0 and 10",
+      "Setting the x-axis title",
+      "Hiding the x-axis"
+    ],
+    "answer": "Setting the x-axis limits to 0 and 10",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Dash component allows you to wrap content in a collapsible container?",
+    "options": [
+      "dcc.Details (HTML5 <details> equivalent)",
+      "dcc.Collapse",
+      "dcc.Accordion",
+      "html.Hide"
+    ],
+    "answer": "dcc.Details (HTML5 <details> equivalent)",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In NetworkX, `nx.write_adjlist(G, path)` saves the graph as:",
+    "options": [
+      "An adjacency list text file",
+      "An adjacency matrix CSV",
+      "An image",
+      "A binary file"
+    ],
+    "answer": "An adjacency list text file",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "To change the size of the figure in Matplotlib *after* it has been created, use:",
+    "options": [
+      "fig.set_size_inches(w, h)",
+      "fig.resize(w, h)",
+      "plt.size(w, h)",
+      "ax.set_size(w, h)"
+    ],
+    "answer": "fig.set_size_inches(w, h)",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Seaborn function is a figure-level interface for drawing linear regression models?",
+    "options": [
+      "sns.lmplot",
+      "sns.regplot (Axes-level)",
+      "sns.linear_model",
+      "sns.trend"
+    ],
+    "answer": "sns.lmplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Bokeh, `p.circle(x, y, size=10)` sets:",
+    "options": [
+      "The diameter of the circles in screen units (pixels)",
+      "The radius in data units",
+      "The area in data units",
+      "The color intensity"
+    ],
+    "answer": "The diameter of the circles in screen units (pixels)",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "A 'Dendrogram' is commonly used to visualize:",
+    "options": [
+      "Hierarchical clustering",
+      "Time series",
+      "Geographic maps",
+      "Network traffic"
+    ],
+    "answer": "Hierarchical clustering",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which principle suggests that 'Visual representations of data must tell the truth'?",
+    "options": [
+      "Tufte's Integrity Principle",
+      "Gestalt Principle",
+      "Color Theory",
+      "Fitts's Law"
+    ],
+    "answer": "Tufte's Integrity Principle",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Matplotlib, `plt.errorbar(x, y, yerr=errors)` plots:",
+    "options": [
+      "Data points with vertical error bars",
+      "A bar chart with errors",
+      "A histogram of errors",
+      "A regression line"
+    ],
+    "answer": "Data points with vertical error bars",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Dash component is used to create a date picker that selects a single date?",
+    "options": [
+      "dcc.DatePickerSingle",
+      "dcc.DatePickerRange",
+      "dcc.DateInput",
+      "html.Date"
+    ],
+    "answer": "dcc.DatePickerSingle",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Seaborn, `sns.clustermap` performs:",
+    "options": [
+      "Hierarchical clustering on both rows and columns of a heatmap",
+      "K-means clustering",
+      "DBSCAN clustering",
+      "PCA"
+    ],
+    "answer": "Hierarchical clustering on both rows and columns of a heatmap",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which NetworkX function calculates the 'Average Clustering Coefficient' of the graph?",
+    "options": [
+      "nx.average_clustering(G)",
+      "nx.clustering_coefficient(G)",
+      "nx.avg_cluster(G)",
+      "nx.mean_clustering(G)"
+    ],
+    "answer": "nx.average_clustering(G)",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which file format is a JSON-based format for graph data, often used in web visualization libraries like D3.js?",
+    "options": [
+      "JSON (node-link format)",
+      "GML",
+      "GraphML",
+      "Pajek"
+    ],
+    "answer": "JSON (node-link format)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Matplotlib, `ax.fill_betweenx(y, x1, x2)` fills:",
+    "options": [
+      "The area between two vertical curves defined by x1 and x2",
+      "The area between two horizontal curves",
+      "The whole plot",
+      "The markers"
+    ],
+    "answer": "The area between two vertical curves defined by x1 and x2",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Seaborn function allows you to change the scaling of plot elements (e.g., 'paper', 'notebook', 'talk', 'poster')?",
+    "options": [
+      "sns.set_context()",
+      "sns.set_scale()",
+      "sns.set_size()",
+      "sns.context()"
+    ],
+    "answer": "sns.set_context()",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Bokeh glyph creates a line with markers at each point?",
+    "options": [
+      "You typically combine `p.line()` and `p.circle()` (or another marker)",
+      "p.line_marker()",
+      "p.plot_line()",
+      "p.draw()"
+    ],
+    "answer": "You typically combine `p.line()` and `p.circle()` (or another marker)",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "What is 'Parallel Coordinates' plot used for?",
+    "options": [
+      "Visualizing multivariate data by plotting each row as a line passing through parallel axes",
+      "Plotting parallel lines",
+      "Comparing two variables only",
+      "Geospatial analysis"
+    ],
+    "answer": "Visualizing multivariate data by plotting each row as a line passing through parallel axes",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Matplotlib, `plt.vlines(x, ymin, ymax)` draws:",
+    "options": [
+      "Vertical lines at each `x` from `ymin` to `ymax`",
+      "Horizontal lines",
+      "Diagonal lines",
+      "A bar chart"
+    ],
+    "answer": "Vertical lines at each `x` from `ymin` to `ymax`",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Dash component displays a static piece of text or HTML content?",
+    "options": [
+      "html.Div",
+      "dcc.Text",
+      "dcc.Label",
+      "html.Span"
+    ],
+    "answer": "html.Div",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Seaborn, `sns.pairplot` is a wrapper around which class?",
+    "options": [
+      "sns.PairGrid",
+      "sns.FacetGrid",
+      "sns.JointGrid",
+      "sns.Grid"
+    ],
+    "answer": "sns.PairGrid",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which NetworkX function returns the shortest path length between all pairs of nodes?",
+    "options": [
+      "nx.all_pairs_shortest_path_length(G)",
+      "nx.shortest_path_all(G)",
+      "nx.all_paths(G)",
+      "nx.path_length(G)"
+    ],
+    "answer": "nx.all_pairs_shortest_path_length(G)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Plotly Express function creates a funnel chart?",
+    "options": [
+      "px.funnel",
+      "px.cone",
+      "px.pyramid",
+      "px.process"
+    ],
+    "answer": "px.funnel",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Matplotlib, `ax.patch.set_alpha(0)` makes:",
+    "options": [
+      "The background of the Axes transparent",
+      "The plot lines transparent",
+      "The text transparent",
+      "The grid transparent"
+    ],
+    "answer": "The background of the Axes transparent",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Dash component allows you to copy text to the clipboard?",
+    "options": [
+      "dcc.Clipboard",
+      "dcc.Copy",
+      "html.Copy",
+      "dcc.TextCopy"
+    ],
+    "answer": "dcc.Clipboard",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Seaborn, `sns.FacetGrid.map()` is used to:",
+    "options": [
+      "Apply a plotting function to each facet's subset of the data",
+      "Map colors",
+      "Create a heatmap",
+      "Map coordinates"
+    ],
+    "answer": "Apply a plotting function to each facet's subset of the data",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Bokeh tool allows you to save the plot as a PNG image?",
+    "options": [
+      "SaveTool",
+      "ExportTool",
+      "DownloadTool",
+      "ImageTool"
+    ],
+    "answer": "SaveTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In NetworkX, the 'Assortativity Coefficient' measures:",
+    "options": [
+      "The preference for nodes to attach to others that are similar (e.g., high degree nodes to high degree nodes)",
+      "The clustering coefficient",
+      "The average path length",
+      "The graph density"
+    ],
+    "answer": "The preference for nodes to attach to others that are similar (e.g., high degree nodes to high degree nodes)",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which visual attribute is least accurate for human perception of quantitative differences?",
+    "options": [
+      "Color Hue",
+      "Position",
+      "Length",
+      "Angle"
+    ],
+    "answer": "Color Hue",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Matplotlib, `plt.rcParams['figure.figsize'] = (10, 6)` sets:",
+    "options": [
+      "The default figure size for all subsequent plots",
+      "The size of the current figure only",
+      "The resolution",
+      "The font size"
+    ],
+    "answer": "The default figure size for all subsequent plots",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Dash component property indicates how often a `dcc.Interval` fires?",
+    "options": [
+      "interval (in milliseconds)",
+      "frequency",
+      "period",
+      "timeout"
+    ],
+    "answer": "interval (in milliseconds)",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Seaborn, `sns.stripplot` is often preferred over `swarmplot` when:",
+    "options": [
+      "The dataset is very large (swarmplot can be slow)",
+      "You want to see the distribution density",
+      "You want a box plot",
+      "You have no categorical data"
+    ],
+    "answer": "The dataset is very large (swarmplot can be slow)",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which NetworkX function creates a complete graph with `n` nodes?",
+    "options": [
+      "nx.complete_graph(n)",
+      "nx.full_graph(n)",
+      "nx.all_connected_graph(n)",
+      "nx.clique(n)"
+    ],
+    "answer": "nx.complete_graph(n)",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Plotly Express function creates a heatmap?",
+    "options": [
+      "px.imshow (or px.density_heatmap)",
+      "px.heatmap",
+      "px.matrix",
+      "px.grid"
+    ],
+    "answer": "px.imshow (or px.density_heatmap)",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Matplotlib, `ax.set_aspect('equal')` is crucial for:",
+    "options": [
+      "Ensuring circles look like circles and not ellipses",
+      "Making the plot square",
+      "Equalizing the font sizes",
+      "Setting equal margins"
+    ],
+    "answer": "Ensuring circles look like circles and not ellipses",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Dash component allows for downloading a dataframe as a CSV/Excel file?",
+    "options": [
+      "dcc.Download",
+      "dcc.Export",
+      "html.Download",
+      "dcc.FileDownload"
+    ],
+    "answer": "dcc.Download",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "In Seaborn, `sns.jointplot(kind='reg')` adds:",
+    "options": [
+      "A linear regression fit and univariate KDE curves",
+      "A hexbin plot",
+      "A kernel density estimate",
+      "A residual plot"
+    ],
+    "answer": "A linear regression fit and univariate KDE curves",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 12",
+    "question": "Which Bokeh model is used to arrange plots in a tabbed interface?",
+    "options": [
+      "Tabs",
+      "Panel",
+      "Container",
+      "Layout"
+    ],
+    "answer": "Tabs",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  }
+]

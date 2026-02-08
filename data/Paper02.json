@@ -1,0 +1,642 @@
+[
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed41"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which of the following data types has a meaningful zero point, allowing for the calculation of ratios?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Interval",
+      "Ratio"
+    ],
+    "answer": "Ratio",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed42"
+    },
+    "paper": "Model Paper 02",
+    "question": "The Gestalt Principle of 'Proximity' suggests that:",
+    "options": [
+      "Objects that are similar in shape or color are perceived as a group",
+      "Objects that are physically close to each other are perceived as a group",
+      "Objects moving in the same direction are perceived as related",
+      "A series of points that form a smooth line are perceived as a single object"
+    ],
+    "answer": "Objects that are physically close to each other are perceived as a group",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed43"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Matplotlib, what does the `figsize` argument in `plt.figure(figsize=(10, 5))` represent?",
+    "options": [
+      "The resolution in DPI",
+      "The width and height of the figure in inches",
+      "The width and height of the figure in pixels",
+      "The aspect ratio of the axes"
+    ],
+    "answer": "The width and height of the figure in inches",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed44"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which Seaborn function creates a multi-plot grid for plotting conditional relationships (faceting)?",
+    "options": [
+      "sns.FacetGrid",
+      "sns.JointGrid",
+      "sns.PairGrid",
+      "sns.ClusterGrid"
+    ],
+    "answer": "sns.FacetGrid",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed45"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Plotly, how do you set the mode of a bar chart to stack bars on top of each other?",
+    "options": [
+      "layout.barmode = 'stack'",
+      "layout.barmode = 'group'",
+      "layout.barmode = 'overlay'",
+      "layout.barmode = 'relative'"
+    ],
+    "answer": "layout.barmode = 'stack'",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed46"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which Dash HTML component is used to create a main heading (equivalent to <h1>)?",
+    "options": [
+      "html.Header",
+      "html.H1",
+      "html.Div",
+      "html.Title"
+    ],
+    "answer": "html.H1",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed47"
+    },
+    "paper": "Model Paper 02",
+    "question": "In NetworkX, `Closeness Centrality` measures:",
+    "options": [
+      "The number of immediate neighbors",
+      "The reciprocal of the sum of the shortest path distances from a node to all other n-1 nodes",
+      "The fraction of shortest paths passing through a node",
+      "The connectivity of a node's neighbors"
+    ],
+    "answer": "The reciprocal of the sum of the shortest path distances from a node to all other n-1 nodes",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed48"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which parameter in `plt.plot()` controls the transparency of the line or marker?",
+    "options": [
+      "transparency",
+      "opacity",
+      "alpha",
+      "visible"
+    ],
+    "answer": "alpha",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed49"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Seaborn, `sns.jointplot()` is primarily used to visualize:",
+    "options": [
+      "The distribution of a single variable",
+      "The relationship between two variables along with their individual marginal distributions",
+      "A heatmap of correlations",
+      "Three-dimensional data"
+    ],
+    "answer": "The relationship between two variables along with their individual marginal distributions",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed50"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which method in Bokeh is used to link a plot to a data source so that changes in the source reflect in the plot?",
+    "options": [
+      "ColumnDataSource",
+      "LinkSource",
+      "DataSource",
+      "BindData"
+    ],
+    "answer": "ColumnDataSource",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed51"
+    },
+    "paper": "Model Paper 02",
+    "question": "What happens if you run a Dash app with `app.run_server(debug=True)`?",
+    "options": [
+      "The app runs in a production environment",
+      "The app automatically reloads when code changes and displays error messages in the browser",
+      "The app prevents any external connections",
+      "The app runs faster by disabling validation"
+    ],
+    "answer": "The app automatically reloads when code changes and displays error messages in the browser",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed52"
+    },
+    "paper": "Model Paper 02",
+    "question": "In NetworkX, how do you create a directed graph?",
+    "options": [
+      "G = nx.Graph(directed=True)",
+      "G = nx.DiGraph()",
+      "G = nx.DirectedGraph()",
+      "G = nx.create_graph('directed')"
+    ],
+    "answer": "G = nx.DiGraph()",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed53"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which Matplotlib function is used to automatically adjust subplot parameters to give specified padding?",
+    "options": [
+      "plt.pack_layout()",
+      "plt.tight_layout()",
+      "plt.auto_layout()",
+      "plt.fit_layout()"
+    ],
+    "answer": "plt.tight_layout()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed54"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Plotly Express, the `color` argument creates:",
+    "options": [
+      "A single color for all data points",
+      "A legend and assigns colors to data points based on a variable's values",
+      "A gradient background",
+      "A transparency effect"
+    ],
+    "answer": "A legend and assigns colors to data points based on a variable's values",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed55"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which property of `dcc.Dropdown` in Dash allows a user to select multiple options?",
+    "options": [
+      "multiple=True",
+      "select_mode='multi'",
+      "multi=True",
+      "options_mode='multiple'"
+    ],
+    "answer": "multi=True",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed56"
+    },
+    "paper": "Model Paper 02",
+    "question": "According to Edward Tufte, 'Chartjunk' refers to:",
+    "options": [
+      "Inaccurate data points",
+      "Visual elements in a chart that are not necessary to comprehend the information",
+      "Charts that are too small to read",
+      "The use of pie charts"
+    ],
+    "answer": "Visual elements in a chart that are not necessary to comprehend the information",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed57"
+    },
+    "paper": "Model Paper 02",
+    "question": "To create a horizontal bar chart in Matplotlib, use:",
+    "options": [
+      "plt.bar(orientation='horizontal')",
+      "plt.hbar()",
+      "plt.barh()",
+      "plt.hist(orientation='horizontal')"
+    ],
+    "answer": "plt.barh()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed58"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Seaborn's `relplot` or `lineplot`, the `style` parameter is used to:",
+    "options": [
+      "Change the font style",
+      "Vary the line style (solid, dashed) or marker style based on a categorical variable",
+      "Apply a CSS style sheet",
+      "Set the background style"
+    ],
+    "answer": "Vary the line style (solid, dashed) or marker style based on a categorical variable",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed59"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which Bokeh tool allows the user to display data values when hovering the mouse over a glyph?",
+    "options": [
+      "Tooltip",
+      "HoverTool",
+      "InspectTool",
+      "InfoTool"
+    ],
+    "answer": "HoverTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed60"
+    },
+    "paper": "Model Paper 02",
+    "question": "In a NetworkX graph `G`, `G.degree[node]` returns:",
+    "options": [
+      "The list of neighbors",
+      "The number of edges incident to the node",
+      "The centrality score of the node",
+      "The weighted sum of edges"
+    ],
+    "answer": "The number of edges incident to the node",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed61"
+    },
+    "paper": "Model Paper 02",
+    "question": "What is the primary purpose of the `PreventUpdate` exception in Dash?",
+    "options": [
+      "To stop the server from crashing",
+      "To prevent a callback from updating its output if certain conditions are met",
+      "To stop the user from clicking a button",
+      "To prevent the browser from refreshing"
+    ],
+    "answer": "To prevent a callback from updating its output if certain conditions are met",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed62"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which argument in `sns.heatmap` sets the range of the color map (i.e., min and max values)?",
+    "options": [
+      "vmin, vmax",
+      "min, max",
+      "range",
+      "limits"
+    ],
+    "answer": "vmin, vmax",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed63"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Plotly, the `hover_data` argument in Express functions is used to:",
+    "options": [
+      "Disable hover tooltips",
+      "Add extra columns to the tooltip that are not mapped to visual properties",
+      "Change the color of the hover label",
+      "Export data on hover"
+    ],
+    "answer": "Add extra columns to the tooltip that are not mapped to visual properties",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed64"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which method is used to create a subplot grid in Bokeh?",
+    "options": [
+      "subplot_grid",
+      "gridplot",
+      "layout_grid",
+      "multi_plot"
+    ],
+    "answer": "gridplot",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed65"
+    },
+    "paper": "Model Paper 02",
+    "question": "To place the legend outside the plot area in Matplotlib, you would typically use:",
+    "options": [
+      "plt.legend(outside=True)",
+      "plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left')",
+      "plt.legend(external=True)",
+      "plt.legend(pos='outside')"
+    ],
+    "answer": "plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left')",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed66"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Seaborn, `sns.stripplot` is often used in conjunction with `sns.boxplot` to:",
+    "options": [
+      "Show the underlying data points on top of the box plot distribution",
+      "Calculate the regression line",
+      "Create a 3D effect",
+      "Hide outliers"
+    ],
+    "answer": "Show the underlying data points on top of the box plot distribution",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed67"
+    },
+    "paper": "Model Paper 02",
+    "question": "The 'Density' of a graph in NetworkX refers to:",
+    "options": [
+      "The number of nodes divided by the number of edges",
+      "The ratio of actual edges to the maximum possible number of edges",
+      "The average weight of the edges",
+      "The number of connected components"
+    ],
+    "answer": "The ratio of actual edges to the maximum possible number of edges",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed68"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which attribute in `dcc.Graph` creates a unique identifier for use in callbacks?",
+    "options": [
+      "name",
+      "tag",
+      "id",
+      "key"
+    ],
+    "answer": "id",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed69"
+    },
+    "paper": "Model Paper 02",
+    "question": "When defining a color palette in Seaborn, `sns.color_palette('pastel')` returns:",
+    "options": [
+      "A list of RGB tuples corresponding to the pastel palette",
+      "A function to generate colors",
+      "A heatmap object",
+      "A boolean value"
+    ],
+    "answer": "A list of RGB tuples corresponding to the pastel palette",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed70"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Matplotlib, what does `ax.twinx()` do?",
+    "options": [
+      "Duplicates the x-axis",
+      "Creates a second y-axis that shares the same x-axis",
+      "Creates a twin figure",
+      "Splits the axis into two"
+    ],
+    "answer": "Creates a second y-axis that shares the same x-axis",
+    "difficulty": "Hard",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed71"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which of the following functions allows you to save a Plotly figure as an interactive HTML file?",
+    "options": [
+      "fig.write_html('plot.html')",
+      "fig.save_web('plot.html')",
+      "fig.export_html('plot.html')",
+      "fig.to_browser('plot.html')"
+    ],
+    "answer": "fig.write_html('plot.html')",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed72"
+    },
+    "paper": "Model Paper 02",
+    "question": "What is the purpose of `dcc.Location` in a Dash app?",
+    "options": [
+      "To track the physical location of the user",
+      "To track and modify the URL bar in the browser for multi-page apps",
+      "To place components in specific locations on the screen",
+      "To find the server IP address"
+    ],
+    "answer": "To track and modify the URL bar in the browser for multi-page apps",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed73"
+    },
+    "paper": "Model Paper 02",
+    "question": "In a box plot, points lying beyond the whiskers are typically considered:",
+    "options": [
+      "Errors",
+      "Outliers",
+      "Medians",
+      "Quartiles"
+    ],
+    "answer": "Outliers",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed74"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which network layout algorithm places nodes in a circle?",
+    "options": [
+      "nx.circular_layout",
+      "nx.spectral_layout",
+      "nx.spring_layout",
+      "nx.random_layout"
+    ],
+    "answer": "nx.circular_layout",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed75"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Seaborn, which parameter is used to add a univariate distribution (like a rug plot) to a `displot`?",
+    "options": [
+      "rug=True",
+      "marginal=True",
+      "hist=True",
+      "density=True"
+    ],
+    "answer": "rug=True",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed76"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which visual channel is most accurate for quantitative data perception according to effectiveness rankings?",
+    "options": [
+      "Color Saturation",
+      "Position on a common scale",
+      "Area",
+      "Angle"
+    ],
+    "answer": "Position on a common scale",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed77"
+    },
+    "paper": "Model Paper 02",
+    "question": "What is the function of `fig.update_traces()` in Plotly?",
+    "options": [
+      "To update properties for all traces (e.g., marker size, color) at once",
+      "To add new data to the figure",
+      "To clear the figure",
+      "To change the background layout"
+    ],
+    "answer": "To update properties for all traces (e.g., marker size, color) at once",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed78"
+    },
+    "paper": "Model Paper 02",
+    "question": "When creating a graph in NetworkX from a Pandas DataFrame, which function is commonly used?",
+    "options": [
+      "nx.from_pandas_edgelist",
+      "nx.create_from_pandas",
+      "nx.read_dataframe",
+      "nx.graph_from_df"
+    ],
+    "answer": "nx.from_pandas_edgelist",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed79"
+    },
+    "paper": "Model Paper 02",
+    "question": "In Matplotlib, `ax.spines['top'].set_visible(False)` is used to:",
+    "options": [
+      "Hide the top border (spine) of the plot",
+      "Hide the title",
+      "Remove the top tick marks only",
+      "Make the top border thicker"
+    ],
+    "answer": "Hide the top border (spine) of the plot",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "_id": {
+      "$oid": "66c64ea34cce23de7b2aed80"
+    },
+    "paper": "Model Paper 02",
+    "question": "Which Seaborn function is specifically designed for visualizing linear regression models?",
+    "options": [
+      "sns.lmplot",
+      "sns.barplot",
+      "sns.lineplot",
+      "sns.catplot"
+    ],
+    "answer": "sns.lmplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  }
+]

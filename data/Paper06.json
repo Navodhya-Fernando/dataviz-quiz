@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 06",
+    "question": "Which of the following data types represents categories with a meaningful order or ranking?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Interval",
+      "Ratio"
+    ],
+    "answer": "Ordinal",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Matplotlib, to color scatter plot points based on an array of values `c`, you must also typically provide:",
+    "options": [
+      "A colormap using `cmap`",
+      "A legend",
+      "A title",
+      "A line style"
+    ],
+    "answer": "A colormap using `cmap`",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Seaborn function is a figure-level interface for drawing relational plots (scatter and line plots)?",
+    "options": [
+      "sns.relplot",
+      "sns.catplot",
+      "sns.displot",
+      "sns.lmplot"
+    ],
+    "answer": "sns.relplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Plotly Express, to group bars side-by-side instead of stacking them, you set `barmode` to:",
+    "options": [
+      "group",
+      "stack",
+      "overlay",
+      "relative"
+    ],
+    "answer": "group",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "How do you initialize a Dash application?",
+    "options": [
+      "app = dash.Dash(__name__)",
+      "app = dash.Application()",
+      "app = dash.init()",
+      "app = new Dash()"
+    ],
+    "answer": "app = dash.Dash(__name__)",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In NetworkX, `G.add_edge(1, 2)` does what?",
+    "options": [
+      "Adds a node 1 and a node 2",
+      "Adds an edge between node 1 and node 2, creating the nodes if they don't exist",
+      "Adds a directed edge from 1 to 2 only",
+      "Adds a weight to an existing edge"
+    ],
+    "answer": "Adds an edge between node 1 and node 2, creating the nodes if they don't exist",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Bokeh glyph is used to create vertical bars?",
+    "options": [
+      "p.vbar()",
+      "p.hbar()",
+      "p.bar()",
+      "p.rect()"
+    ],
+    "answer": "p.vbar()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Matplotlib Object-Oriented style, how do you set the title of a specific Axes object `ax`?",
+    "options": [
+      "ax.set_title('Title')",
+      "ax.title('Title')",
+      "plt.title('Title')",
+      "ax.set_header('Title')"
+    ],
+    "answer": "ax.set_title('Title')",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which parameters in `sns.FacetGrid` allow you to grid by row and column variables?",
+    "options": [
+      "row, col",
+      "x, y",
+      "rows, cols",
+      "grid_r, grid_c"
+    ],
+    "answer": "row, col",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Plotly animations, the `animation_group` parameter ensures that:",
+    "options": [
+      "Rows with matching values in this column are treated as the same object across frames",
+      "The animation loops",
+      "The color stays constant",
+      "The axis ranges do not change"
+    ],
+    "answer": "Rows with matching values in this column are treated as the same object across frames",
+    "difficulty": "Hard",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which visual variable is most effective for distinguishing between different nominal categories?",
+    "options": [
+      "Color Hue",
+      "Color Saturation",
+      "Size",
+      "Slope"
+    ],
+    "answer": "Color Hue",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "To plot error bars in Matplotlib, the function used is:",
+    "options": [
+      "plt.errorbar()",
+      "plt.plot_error()",
+      "plt.bar_error()",
+      "plt.err()"
+    ],
+    "answer": "plt.errorbar()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which keyword argument in `app.run_server()` allows for hot-reloading and better error reporting in Dash?",
+    "options": [
+      "debug=True",
+      "dev_mode=True",
+      "reload=True",
+      "hot_reload=True"
+    ],
+    "answer": "debug=True",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "An 'Adjacency Matrix' is a representation of a graph where:",
+    "options": [
+      "Rows and columns represent nodes, and entries represent edges",
+      "Rows represent nodes and columns represent edges",
+      "It is a list of lists",
+      "It is a visual plot of the graph"
+    ],
+    "answer": "Rows and columns represent nodes, and entries represent edges",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Seaborn, setting `ci=None` in a line plot or bar plot will:",
+    "options": [
+      "Remove the confidence interval bands/bars",
+      "Set the color intensity to None",
+      "Remove the line or bar entirely",
+      "Use the default confidence interval"
+    ],
+    "answer": "Remove the confidence interval bands/bars",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Bokeh layout function stacks plots vertically?",
+    "options": [
+      "column()",
+      "row()",
+      "stack()",
+      "gridplot()"
+    ],
+    "answer": "column()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "The concept of 'Small Multiples' involves:",
+    "options": [
+      "A series of similar graphs using the same scale and axes, allowing for easy comparison",
+      "Using very small fonts",
+      "Plotting only a small subset of the data",
+      "Using thumbnail images"
+    ],
+    "answer": "A series of similar graphs using the same scale and axes, allowing for easy comparison",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "To adjust the spacing between subplots in Matplotlib to prevent overlap, you can use:",
+    "options": [
+      "plt.subplots_adjust()",
+      "plt.spacing()",
+      "plt.set_margin()",
+      "plt.layout_padding()"
+    ],
+    "answer": "plt.subplots_adjust()",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In `plotly.graph_objects`, `go.Layout` is used to:",
+    "options": [
+      "Define non-data aspects of the plot (titles, axis labels, margins)",
+      "Define the data points",
+      "Calculate statistics",
+      "Import data"
+    ],
+    "answer": "Define non-data aspects of the plot (titles, axis labels, margins)",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "To access the `State` of a component in a Dash callback, you must import it from:",
+    "options": [
+      "dash.dependencies",
+      "dash.core_components",
+      "dash.html_components",
+      "dash.state"
+    ],
+    "answer": "dash.dependencies",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which algorithm is used in NetworkX to find the shortest path in a weighted graph?",
+    "options": [
+      "Dijkstra's Algorithm",
+      "Prim's Algorithm",
+      "Kruskal's Algorithm",
+      "PageRank"
+    ],
+    "answer": "Dijkstra's Algorithm",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In `sns.catplot`, the `kind` parameter determines:",
+    "options": [
+      "The type of categorical plot to draw (e.g., 'bar', 'box', 'violin')",
+      "The color palette",
+      "The data source",
+      "The file format to save"
+    ],
+    "answer": "The type of categorical plot to draw (e.g., 'bar', 'box', 'violin')",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which function allows Bokeh to generate a static HTML file as output?",
+    "options": [
+      "output_file()",
+      "save_html()",
+      "export_html()",
+      "file_output()"
+    ],
+    "answer": "output_file()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which colormap type is best for sequential data with a natural ordering (e.g., temperature from low to high)?",
+    "options": [
+      "Sequential",
+      "Diverging",
+      "Qualitative",
+      "Random"
+    ],
+    "answer": "Sequential",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "The `figsize` argument in `plt.figure()` accepts a tuple representing:",
+    "options": [
+      "(width, height) in inches",
+      "(width, height) in pixels",
+      "(height, width) in inches",
+      "(resolution, quality)"
+    ],
+    "answer": "(width, height) in inches",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Dash, the `style` property of an `html.Div` component accepts:",
+    "options": [
+      "A dictionary of CSS properties (camelCased keys)",
+      "A string of CSS code",
+      "A link to a CSS file",
+      "A list of class names"
+    ],
+    "answer": "A dictionary of CSS properties (camelCased keys)",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Plotly Express, the `hover_name` argument is used to:",
+    "options": [
+      "Set the title of the hover tooltip to values from a column",
+      "Change the font of the hover text",
+      "Disable the hover effect",
+      "Set the name of the trace"
+    ],
+    "answer": "Set the title of the hover tooltip to values from a column",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "The 'Degree Distribution' of a network is:",
+    "options": [
+      "The probability distribution of the degrees of the nodes over the whole network",
+      "The average degree of the nodes",
+      "The layout of the nodes",
+      "The sum of all edge weights"
+    ],
+    "answer": "The probability distribution of the degrees of the nodes over the whole network",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Seaborn function draws a 'rug plot' (ticks on an axis) to show the marginal distribution of data?",
+    "options": [
+      "sns.rugplot",
+      "sns.tickplot",
+      "sns.margplot",
+      "sns.axisplot"
+    ],
+    "answer": "sns.rugplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Bokeh function arranges plots horizontally in a row?",
+    "options": [
+      "row()",
+      "column()",
+      "hbox()",
+      "grid()"
+    ],
+    "answer": "row()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "According to research on visual perception, which channel is generally LESS effective for quantitative data than 'Position'?",
+    "options": [
+      "Area",
+      "Length",
+      "Angle",
+      "All of the above"
+    ],
+    "answer": "All of the above",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Matplotlib, `dpi` stands for:",
+    "options": [
+      "Dots Per Inch (resolution)",
+      "Data Point Index",
+      "Display Pixel Interface",
+      "Digital Plot Image"
+    ],
+    "answer": "Dots Per Inch (resolution)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Dash Core Component allows users to select a range of dates?",
+    "options": [
+      "dcc.DatePickerRange",
+      "dcc.DateRange",
+      "dcc.CalendarRange",
+      "html.DateInput"
+    ],
+    "answer": "dcc.DatePickerRange",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "The function `nx.draw(G)` in NetworkX:",
+    "options": [
+      "Draws the graph G using Matplotlib",
+      "Saves the graph to a file",
+      "Calculates the layout only",
+      "Exports to Gephi"
+    ],
+    "answer": "Draws the graph G using Matplotlib",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "In Seaborn line plots, the `style` parameter can be used to:",
+    "options": [
+      "Use different line styles (solid, dashed) for different categories",
+      "Change the font style",
+      "Set the background style",
+      "Change the color palette"
+    ],
+    "answer": "Use different line styles (solid, dashed) for different categories",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Plotly Express function is used to create a Sunburst chart (hierarchical data)?",
+    "options": [
+      "px.sunburst",
+      "px.pie",
+      "px.treemap",
+      "px.hierarchy"
+    ],
+    "answer": "px.sunburst",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "Which Bokeh widget allows for organizing content into switchable tabs?",
+    "options": [
+      "Tabs and Panel",
+      "TabGroup",
+      "Switcher",
+      "Notebook"
+    ],
+    "answer": "Tabs and Panel",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "To add a legend to a specific Axes object `ax` in Matplotlib, use:",
+    "options": [
+      "ax.legend()",
+      "ax.add_legend()",
+      "plt.legend()",
+      "ax.show_legend()"
+    ],
+    "answer": "ax.legend()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "If a Dash callback has 2 Outputs, the callback function must return:",
+    "options": [
+      "A tuple or list with exactly 2 values",
+      "A dictionary with 2 keys",
+      "Two separate return statements",
+      "A single string"
+    ],
+    "answer": "A tuple or list with exactly 2 values",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 06",
+    "question": "A graph is said to be 'Connected' if:",
+    "options": [
+      "There is a path between every pair of vertices",
+      "Every node is connected to every other node (fully connected)",
+      "It has no cycles",
+      "It has at least one edge"
+    ],
+    "answer": "There is a path between every pair of vertices",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  }
+]

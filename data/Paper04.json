@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Gestalt principle explains why we perceive a series of disconnected dots as a continuous line?",
+    "options": [
+      "Continuity",
+      "Closure",
+      "Similarity",
+      "Proximity"
+    ],
+    "answer": "Continuity",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Matplotlib, what is the purpose of `plt.clf()`?",
+    "options": [
+      "Close the figure window",
+      "Clear the current figure",
+      "Clear the current axes",
+      "Create a legend figure"
+    ],
+    "answer": "Clear the current figure",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Seaborn function is a figure-level interface for drawing categorical plots onto a FacetGrid?",
+    "options": [
+      "sns.catplot",
+      "sns.boxplot",
+      "sns.violinplot",
+      "sns.barplot"
+    ],
+    "answer": "sns.catplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Plotly, which command is used to update the properties of the x-axis specifically?",
+    "options": [
+      "fig.update_xaxes()",
+      "fig.layout.xaxis.update()",
+      "fig.update_layout(xaxis=...)",
+      "All of the above"
+    ],
+    "answer": "All of the above",
+    "difficulty": "Hard",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Dash component allows users to upload files?",
+    "options": [
+      "dcc.Upload",
+      "dcc.File",
+      "html.Input(type='file')",
+      "dcc.Import"
+    ],
+    "answer": "dcc.Upload",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In NetworkX, a graph where edges have a direction (source to target) is called a:",
+    "options": [
+      "Undirected Graph",
+      "DiGraph",
+      "MultiGraph",
+      "Weighted Graph"
+    ],
+    "answer": "DiGraph",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "To change the scale of an axis to logarithmic in Matplotlib, use:",
+    "options": [
+      "plt.xscale('log')",
+      "plt.logscale('x')",
+      "plt.axis('log')",
+      "plt.set_scale('log')"
+    ],
+    "answer": "plt.xscale('log')",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Seaborn parameter allows you to define the order of categories on the x-axis?",
+    "options": [
+      "sort_order",
+      "order",
+      "categories",
+      "rank"
+    ],
+    "answer": "order",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which function allows you to output a Bokeh plot to a standalone HTML file?",
+    "options": [
+      "output_file()",
+      "save_html()",
+      "export_file()",
+      "write_file()"
+    ],
+    "answer": "output_file()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "The 'Diameter' of a graph in Network Analysis is:",
+    "options": [
+      "The number of nodes in the graph",
+      "The maximum eccentricity of any node in the graph (longest shortest path)",
+      "The average degree of the graph",
+      "The circumference of the circular layout"
+    ],
+    "answer": "The maximum eccentricity of any node in the graph (longest shortest path)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which type of color palette is best for data that represents a range from negative to positive with a neutral midpoint?",
+    "options": [
+      "Sequential",
+      "Diverging",
+      "Qualitative",
+      "Categorical"
+    ],
+    "answer": "Diverging",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Matplotlib, what does `ax.fill_between()` do?",
+    "options": [
+      "Fills the area between two horizontal curves",
+      "Fills the entire background color",
+      "Fills the bars in a bar chart",
+      "Fills markers with color"
+    ],
+    "answer": "Fills the area between two horizontal curves",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Plotly Express function is used to create a map where regions are colored based on a data value?",
+    "options": [
+      "px.scatter_geo",
+      "px.choropleth",
+      "px.line_geo",
+      "px.map"
+    ],
+    "answer": "px.choropleth",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Dash, to identify which input triggered a callback, you can inspect:",
+    "options": [
+      "dash.callback_context",
+      "dash.trigger_id",
+      "app.context",
+      "The callback arguments"
+    ],
+    "answer": "dash.callback_context",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Seaborn function is best for comparing the distribution of a quantitative variable across levels of a categorical variable?",
+    "options": [
+      "sns.boxplot",
+      "sns.scatterplot",
+      "sns.heatmap",
+      "sns.lineplot"
+    ],
+    "answer": "sns.boxplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In NetworkX, `G.neighbors(n)` returns:",
+    "options": [
+      "An iterator over all nodes connected to node n",
+      "The number of neighbors",
+      "The degree of node n",
+      "The edges connected to node n"
+    ],
+    "answer": "An iterator over all nodes connected to node n",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Edward Tufte's 'Lie Factor' is calculated as:",
+    "options": [
+      "Size of effect in graphic / Size of effect in data",
+      "Size of effect in data / Size of effect in graphic",
+      "Data Ink / Total Ink",
+      "Total Ink / Data Ink"
+    ],
+    "answer": "Size of effect in graphic / Size of effect in data",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "To add a text label at a specific coordinate (x, y) in Matplotlib, use:",
+    "options": [
+      "plt.text(x, y, 'Label')",
+      "plt.label(x, y, 'Label')",
+      "plt.write(x, y, 'Label')",
+      "plt.annotate_text(x, y, 'Label')"
+    ],
+    "answer": "plt.text(x, y, 'Label')",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "The `dcc.Tabs` and `dcc.Tab` components in Dash are used to:",
+    "options": [
+      "Create browser tabs",
+      "Create tabbed content areas within the application",
+      "Indent code",
+      "Create tables"
+    ],
+    "answer": "Create tabbed content areas within the application",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Seaborn function draws a scatterplot where one variable is categorical, similar to `stripplot`, but points are grouped to avoid overlap?",
+    "options": [
+      "sns.swarmplot",
+      "sns.pointplot",
+      "sns.count plot",
+      "sns.jitterplot"
+    ],
+    "answer": "sns.swarmplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Plotly, `fig.add_trace(go.Scatter(...))` is used to:",
+    "options": [
+      "Replace the existing plot",
+      "Add a new series of data to the existing figure",
+      "Trace the execution of the plot code",
+      "Add a background image"
+    ],
+    "answer": "Add a new series of data to the existing figure",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "A 'Bipartite Graph' is a graph whose vertices can be divided into:",
+    "options": [
+      "Two disjoint and independent sets",
+      "Two connected components",
+      "Three or more sets",
+      "Weighted and unweighted nodes"
+    ],
+    "answer": "Two disjoint and independent sets",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Bokeh model is used to create a slider widget?",
+    "options": [
+      "Slider",
+      "RangeSlider",
+      "InputSlider",
+      "Scrollbar"
+    ],
+    "answer": "Slider",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In 'Data-Ink Ratio', 'Data-Ink' refers to:",
+    "options": [
+      "The ink used for the non-redundant display of data information",
+      "The ink used for gridlines and background",
+      "The ink used for axis labels",
+      "The total ink used in the printer"
+    ],
+    "answer": "The ink used for the non-redundant display of data information",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "To rotate the x-axis tick labels in Matplotlib, one common method is:",
+    "options": [
+      "plt.xticks(rotation=45)",
+      "plt.rotate_x(45)",
+      "ax.set_rotation(45)",
+      "plt.axis(rotation=45)"
+    ],
+    "answer": "plt.xticks(rotation=45)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Dash library is used for creating data tables?",
+    "options": [
+      "dash_table",
+      "dash_html_components",
+      "dash_core_components",
+      "dash_grid"
+    ],
+    "answer": "dash_table",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Seaborn, `hue_order` allows you to:",
+    "options": [
+      "Specify the order of processing for the hue variable",
+      "Specify the order of appearance of the legend items and colors",
+      "Sort the data numerically",
+      "Change the hue of the background"
+    ],
+    "answer": "Specify the order of appearance of the legend items and colors",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which NetworkX function creates an empty graph?",
+    "options": [
+      "nx.Graph()",
+      "nx.EmptyGraph()",
+      "nx.NewGraph()",
+      "nx.create()"
+    ],
+    "answer": "nx.Graph()",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which chart type is best for showing the composition of a whole (part-to-whole relationship)?",
+    "options": [
+      "Line Chart",
+      "Pie Chart",
+      "Scatter Plot",
+      "Box Plot"
+    ],
+    "answer": "Pie Chart",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Matplotlib, 3D plotting requires importing:",
+    "options": [
+      "from mpl_toolkits.mplot3d import Axes3D",
+      "import matplotlib.3d",
+      "import matplotlib.pyplot3d",
+      "from matplotlib import 3d"
+    ],
+    "answer": "from mpl_toolkits.mplot3d import Axes3D",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which argument in Dash's `dcc.Graph` creates a responsive graph that resizes with the window?",
+    "options": [
+      "responsive=True",
+      "fluid=True",
+      "resize=True",
+      "autosize=True"
+    ],
+    "answer": "responsive=True",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Seaborn, what is the default behavior of `estimator` in bar plots?",
+    "options": [
+      "It calculates the mean",
+      "It calculates the sum",
+      "It calculates the median",
+      "It calculates the count"
+    ],
+    "answer": "It calculates the mean",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which Bokeh tool allows zooming in and out of the plot?",
+    "options": [
+      "WheelZoomTool",
+      "PanTool",
+      "BoxSelectTool",
+      "TapTool"
+    ],
+    "answer": "WheelZoomTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "A 'Clique' in a graph is defined as:",
+    "options": [
+      "A subset of vertices where every two distinct vertices are adjacent (fully connected)",
+      "A set of disconnected nodes",
+      "A path that visits every node once",
+      "A cycle in the graph"
+    ],
+    "answer": "A subset of vertices where every two distinct vertices are adjacent (fully connected)",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "To display a colorbar in a Matplotlib plot, use:",
+    "options": [
+      "plt.colorbar()",
+      "plt.show_color()",
+      "plt.legend()",
+      "plt.palette()"
+    ],
+    "answer": "plt.colorbar()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Plotly Express, the `facet_col` argument is used to:",
+    "options": [
+      "Create subplots in separate columns based on a categorical variable",
+      "Color the columns of a bar chart",
+      "Filter the data by column",
+      "Add a column to the dataframe"
+    ],
+    "answer": "Create subplots in separate columns based on a categorical variable",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which property of `dcc.Slider` sets the steps between allowed values?",
+    "options": [
+      "step",
+      "interval",
+      "gap",
+      "range"
+    ],
+    "answer": "step",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "In Seaborn, `sns.kdeplot` visualizes:",
+    "options": [
+      "The Kernel Density Estimate (probability density) of the data",
+      "A scatter plot with a regression line",
+      "A box plot with whiskers",
+      "A simple histogram"
+    ],
+    "answer": "The Kernel Density Estimate (probability density) of the data",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "Which file format is NOT typically supported by NetworkX's read/write functions?",
+    "options": [
+      "GML",
+      "GraphML",
+      "Adjacency List",
+      "MP4"
+    ],
+    "answer": "MP4",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 04",
+    "question": "The 'Closure' Gestalt principle suggests that:",
+    "options": [
+      "The mind fills in missing information to create a complete image",
+      "Objects close together are grouped",
+      "Objects moving together are grouped",
+      "Similar objects are grouped"
+    ],
+    "answer": "The mind fills in missing information to create a complete image",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  }
+]

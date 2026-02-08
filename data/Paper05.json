@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 05",
+    "question": "Which of the following color schemes is best suited for nominal (categorical) data?",
+    "options": [
+      "Sequential (e.g., light blue to dark blue)",
+      "Diverging (e.g., red to white to blue)",
+      "Qualitative (e.g., distinct hues like red, green, blue)",
+      "Binary (black and white)"
+    ],
+    "answer": "Qualitative (e.g., distinct hues like red, green, blue)",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Matplotlib, to create a scatter plot with varying marker sizes, you typically pass an array to which parameter?",
+    "options": [
+      "size",
+      "s",
+      "markersize",
+      "scale"
+    ],
+    "answer": "s",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Seaborn function is used to create a heatmap specifically for visualizing missing data in a dataset (often used in preliminary analysis)?",
+    "options": [
+      "sns.heatmap(df.isnull())",
+      "sns.missingplot()",
+      "sns.nullplot()",
+      "sns.na_plot()"
+    ],
+    "answer": "sns.heatmap(df.isnull())",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Plotly, what is the default renderer when running in a standard Jupyter Notebook?",
+    "options": [
+      "browser",
+      "notebook",
+      "jupyterlab",
+      "plotly_mimetype"
+    ],
+    "answer": "plotly_mimetype",
+    "difficulty": "Hard",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Dash component is commonly used to create a dropdown menu?",
+    "options": [
+      "dcc.Menu",
+      "dcc.Select",
+      "dcc.Dropdown",
+      "html.Select"
+    ],
+    "answer": "dcc.Dropdown",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In NetworkX, the 'Betweenness Centrality' of a node is calculated based on:",
+    "options": [
+      "The number of shortest paths passing through the node",
+      "The number of direct connections",
+      "The distance to the furthest node",
+      "The degree of the node"
+    ],
+    "answer": "The number of shortest paths passing through the node",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "To add a label to the y-axis in Matplotlib, use:",
+    "options": [
+      "plt.ylabel()",
+      "plt.y_label()",
+      "plt.axis_label('y')",
+      "plt.label_y()"
+    ],
+    "answer": "plt.ylabel()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Seaborn function combines a boxplot with a kernel density estimation?",
+    "options": [
+      "sns.violinplot",
+      "sns.boxenplot",
+      "sns.kdebox",
+      "sns.catplot"
+    ],
+    "answer": "sns.violinplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which function allows you to show a Bokeh plot?",
+    "options": [
+      "display()",
+      "show()",
+      "render()",
+      "plot()"
+    ],
+    "answer": "show()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "A 'Connected Component' in an undirected graph is:",
+    "options": [
+      "A subgraph in which any two vertices are connected to each other by paths",
+      "A single node with no edges",
+      "The path with the highest weight",
+      "A loop in the graph"
+    ],
+    "answer": "A subgraph in which any two vertices are connected to each other by paths",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In the context of pre-attentive processing, which attribute is detected most rapidly by the human eye?",
+    "options": [
+      "Text labels",
+      "Color",
+      "Numerical values",
+      "Complex shapes"
+    ],
+    "answer": "Color",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Matplotlib, `plt.legend(loc='best')` does what?",
+    "options": [
+      "Places the legend at the top-right corner",
+      "Places the legend in a location that minimizes overlap with the plotted data",
+      "Places the legend outside the plot",
+      "Hides the legend"
+    ],
+    "answer": "Places the legend in a location that minimizes overlap with the plotted data",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Plotly Express function creates a line plot?",
+    "options": [
+      "px.line",
+      "px.curve",
+      "px.connect",
+      "px.path"
+    ],
+    "answer": "px.line",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Dash, `app.layout` must be assigned to:",
+    "options": [
+      "A function that returns a component",
+      "A tree of components (e.g., html.Div containing other components)",
+      "A string of HTML",
+      "A dictionary of settings"
+    ],
+    "answer": "A tree of components (e.g., html.Div containing other components)",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Seaborn function is useful for plotting the relationship between two variables with a bivariate kernel density estimate?",
+    "options": [
+      "sns.kdeplot(x=x, y=y)",
+      "sns.distplot(x, y)",
+      "sns.lineplot(x, y)",
+      "sns.barplot(x, y)"
+    ],
+    "answer": "sns.kdeplot(x=x, y=y)",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In NetworkX, to calculate the number of nodes in a graph `G`, use:",
+    "options": [
+      "G.number_of_nodes()",
+      "G.count_nodes()",
+      "G.size()",
+      "G.length()"
+    ],
+    "answer": "G.number_of_nodes()",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which principle states that 'The representation of numbers, as physically measured on the surface of the graphic itself, should be directly proportional to the numerical quantities represented'?",
+    "options": [
+      "Tufte's Lie Factor Principle",
+      "The Data-Ink Principle",
+      "The Gestalt Principle of Similarity",
+      "The Principle of Least Resistance"
+    ],
+    "answer": "Tufte's Lie Factor Principle",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "To change the size of the font in Matplotlib title, use:",
+    "options": [
+      "plt.title('Title', fontsize=20)",
+      "plt.title('Title', size=20)",
+      "plt.title('Title', font=20)",
+      "plt.set_title_size(20)"
+    ],
+    "answer": "plt.title('Title', fontsize=20)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Dash Core Component is used to input text?",
+    "options": [
+      "dcc.Input(type='text')",
+      "dcc.TextEntry",
+      "dcc.StringInput",
+      "html.TextInput"
+    ],
+    "answer": "dcc.Input(type='text')",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Seaborn, `col_wrap` is an argument for which function?",
+    "options": [
+      "sns.FacetGrid (and figure-level functions like relplot, catplot)",
+      "sns.heatmap",
+      "sns.pairplot",
+      "sns.jointplot"
+    ],
+    "answer": "sns.FacetGrid (and figure-level functions like relplot, catplot)",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Plotly trace type is used for 3D Surface plots?",
+    "options": [
+      "go.Surface",
+      "go.Mesh3d",
+      "go.Scatter3d",
+      "go.Heatmap3d"
+    ],
+    "answer": "go.Surface",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "A 'Tree' in graph theory is a graph that is:",
+    "options": [
+      "Connected and acyclic (has no cycles)",
+      "Fully connected",
+      "Disconnected",
+      "Cyclic"
+    ],
+    "answer": "Connected and acyclic (has no cycles)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Bokeh glyph is used to draw circles?",
+    "options": [
+      "p.circle()",
+      "p.dot()",
+      "p.point()",
+      "p.marker(type='circle')"
+    ],
+    "answer": "p.circle()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "What is 'Chartjunk'?",
+    "options": [
+      "Excessive and unnecessary visual elements in a chart",
+      "A chart that is broken",
+      "A chart with no data",
+      "A type of modern art"
+    ],
+    "answer": "Excessive and unnecessary visual elements in a chart",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Matplotlib, to set the aspect ratio of the plot to be equal (square), use:",
+    "options": [
+      "plt.axis('equal')",
+      "plt.axis('square')",
+      "plt.aspect('equal')",
+      "plt.set_aspect('square')"
+    ],
+    "answer": "plt.axis('equal')",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Dash library provides styled components based on Bootstrap?",
+    "options": [
+      "dash_bootstrap_components",
+      "dash_core_components",
+      "dash_html_components",
+      "dash_style"
+    ],
+    "answer": "dash_bootstrap_components",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Seaborn, `palette` is used to:",
+    "options": [
+      "Set the color scheme for the plot",
+      "Set the font size",
+      "Set the marker style",
+      "Set the background color"
+    ],
+    "answer": "Set the color scheme for the plot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which NetworkX function returns the density of a graph?",
+    "options": [
+      "nx.density(G)",
+      "nx.graph_density(G)",
+      "G.density()",
+      "nx.completeness(G)"
+    ],
+    "answer": "nx.density(G)",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which visualization is best for showing the distribution of a continuous variable?",
+    "options": [
+      "Histogram",
+      "Pie Chart",
+      "Bar Chart",
+      "Tree Map"
+    ],
+    "answer": "Histogram",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Matplotlib, `plt.subplot(2, 1, 2)` selects:",
+    "options": [
+      "The second subplot in a grid with 2 rows and 1 column",
+      "The first subplot in a grid with 2 columns and 1 row",
+      "The second figure",
+      "The entire grid"
+    ],
+    "answer": "The second subplot in a grid with 2 rows and 1 column",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which attribute of `dcc.Interval` in Dash controls the time in milliseconds between updates?",
+    "options": [
+      "interval",
+      "n_intervals",
+      "time",
+      "frequency"
+    ],
+    "answer": "interval",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Seaborn, `sns.barplot` typically shows what value as the height of the bar?",
+    "options": [
+      "The mean of the variable",
+      "The count of observations",
+      "The maximum value",
+      "The standard deviation"
+    ],
+    "answer": "The mean of the variable",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Bokeh tool allows you to select a region of points using a rectangular box?",
+    "options": [
+      "BoxSelectTool",
+      "LassoSelectTool",
+      "TapTool",
+      "PolySelectTool"
+    ],
+    "answer": "BoxSelectTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "A 'Cycle' in a graph is:",
+    "options": [
+      "A path that starts and ends at the same node with no other repeated nodes",
+      "A path that visits every node exactly once",
+      "A disconnected component",
+      "A node with degree 0"
+    ],
+    "answer": "A path that starts and ends at the same node with no other repeated nodes",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "To save a figure with a transparent background in Matplotlib, use:",
+    "options": [
+      "plt.savefig('name.png', transparent=True)",
+      "plt.savefig('name.png', background='none')",
+      "plt.savefig('name.png', alpha=0)",
+      "plt.save('name.png', trans=True)"
+    ],
+    "answer": "plt.savefig('name.png', transparent=True)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Plotly Express function creates a box plot?",
+    "options": [
+      "px.box",
+      "px.boxplot",
+      "px.catbox",
+      "px.whiskers"
+    ],
+    "answer": "px.box",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which Dash component is used to create a checklist?",
+    "options": [
+      "dcc.Checklist",
+      "dcc.CheckBox",
+      "dcc.Select",
+      "html.Checkbox"
+    ],
+    "answer": "dcc.Checklist",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "In Seaborn, `hue` can be applied to `sns.scatterplot` to:",
+    "options": [
+      "Color points based on a categorical or continuous variable",
+      "Change the size of points",
+      "Change the shape of points",
+      "Add a title"
+    ],
+    "answer": "Color points based on a categorical or continuous variable",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "Which file format is widely used for saving graph structures including nodes, edges, and attributes?",
+    "options": [
+      "GEXF (Graph Exchange XML Format)",
+      "TXT",
+      "PNG",
+      "DOCX"
+    ],
+    "answer": "GEXF (Graph Exchange XML Format)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 05",
+    "question": "The 'Gestalt Principle of Similarity' states that:",
+    "options": [
+      "Objects that look similar (shape, color, size) are perceived as being part of the same group",
+      "Objects that are close together are grouped",
+      "Objects moving together are grouped",
+      "Incomplete objects are perceived as whole"
+    ],
+    "answer": "Objects that look similar (shape, color, size) are perceived as being part of the same group",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  }
+]

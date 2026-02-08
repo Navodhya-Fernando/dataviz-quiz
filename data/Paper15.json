@@ -1,0 +1,522 @@
+[
+  {
+    "paper": "Model Paper 15",
+    "question": "Which principle of graphical integrity states that the representation of numbers, as physically measured on the surface of the graphic itself, should be directly proportional to the numerical quantities represented?",
+    "options": [
+      "The Principle of Proportionality",
+      "The Lie Factor Principle",
+      "The Data-Ink Principle",
+      "The Scaling Principle"
+    ],
+    "answer": "The Lie Factor Principle",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Matplotlib, when using `fig, ax = plt.subplots()`, what does the variable `ax` represent?",
+    "options": [
+      "The entire figure window",
+      "The axes object (the plot area with axis lines, ticks, and labels)",
+      "The x-axis only",
+      "The legend"
+    ],
+    "answer": "The axes object (the plot area with axis lines, ticks, and labels)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Seaborn function creates a grid of histograms or KDE plots for each variable in the dataset on the diagonal, and scatter plots for the off-diagonals?",
+    "options": [
+      "sns.pairplot",
+      "sns.jointplot",
+      "sns.gridplot",
+      "sns.matrixplot"
+    ],
+    "answer": "sns.pairplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Plotly Express, which argument allows you to create an animation frames based on a column in the dataframe?",
+    "options": [
+      "animation_frame",
+      "time_frame",
+      "frame_col",
+      "animate_by"
+    ],
+    "answer": "animation_frame",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Dash component property typically contains the data entered by the user in a text input box?",
+    "options": [
+      "text",
+      "content",
+      "value",
+      "input"
+    ],
+    "answer": "value",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In NetworkX, the 'Closeness Centrality' of a node is calculated as:",
+    "options": [
+      "The reciprocal of the sum of the shortest path distances from the node to all other nodes",
+      "The number of edges connected to the node",
+      "The number of shortest paths passing through the node",
+      "The ratio of actual triangles to possible triangles"
+    ],
+    "answer": "The reciprocal of the sum of the shortest path distances from the node to all other nodes",
+    "difficulty": "Hard",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "To add a grid to a Matplotlib plot, you use:",
+    "options": [
+      "plt.grid()",
+      "plt.show_grid()",
+      "ax.draw_grid()",
+      "plt.background(grid=True)"
+    ],
+    "answer": "plt.grid()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Seaborn function is deprecated in favor of `displot` or `histplot`?",
+    "options": [
+      "sns.distplot",
+      "sns.kdeplot",
+      "sns.rugplot",
+      "sns.countplot"
+    ],
+    "answer": "sns.distplot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Bokeh function allows you to arrange plots in a grid layout?",
+    "options": [
+      "gridplot()",
+      "layout_grid()",
+      "arrange()",
+      "multiplot()"
+    ],
+    "answer": "gridplot()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Graph Theory, a 'Clique' is defined as:",
+    "options": [
+      "A subset of vertices of an undirected graph such that every two distinct vertices in the clique are adjacent",
+      "A set of disconnected nodes",
+      "A path that visits every node exactly once",
+      "A node with the highest degree"
+    ],
+    "answer": "A subset of vertices of an undirected graph such that every two distinct vertices in the clique are adjacent",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Gestalt principle explains why we perceive a series of dots arranged in a line as a line rather than individual dots?",
+    "options": [
+      "Continuity",
+      "Closure",
+      "Similarity",
+      "Proximity"
+    ],
+    "answer": "Continuity",
+    "difficulty": "Moderate",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Matplotlib, `plt.clf()` is used to:",
+    "options": [
+      "Clear the current figure",
+      "Close the figure window",
+      "Clear the legend",
+      "Clear the font settings"
+    ],
+    "answer": "Clear the current figure",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Dash, `dcc.Location` is used to:",
+    "options": [
+      "Track and modify the URL address bar",
+      "Get the user's GPS coordinates",
+      "Set the location of a div",
+      "Locate elements in the DOM"
+    ],
+    "answer": "Track and modify the URL address bar",
+    "difficulty": "Moderate",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Seaborn function creates a scatter plot with a linear regression line fitted to the data?",
+    "options": [
+      "sns.regplot",
+      "sns.lineplot",
+      "sns.scatterplot",
+      "sns.fitplot"
+    ],
+    "answer": "sns.regplot",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Plotly Express, `px.scatter_matrix` is used to visualize:",
+    "options": [
+      "Pairwise relationships between multiple variables (similar to a pairplot)",
+      "A single 3D scatter plot",
+      "A correlation matrix heatmap",
+      "A network graph"
+    ],
+    "answer": "Pairwise relationships between multiple variables (similar to a pairplot)",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In NetworkX, `nx.is_connected(G)` returns True if:",
+    "options": [
+      "Every node in the graph is reachable from every other node",
+      "The graph is fully connected (every node connected to every other)",
+      "The graph has no cycles",
+      "The graph has more edges than nodes"
+    ],
+    "answer": "Every node in the graph is reachable from every other node",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which visual channel is considered the most accurate for quantitative data?",
+    "options": [
+      "Position along a common scale",
+      "Color Saturation",
+      "Area",
+      "Volume"
+    ],
+    "answer": "Position along a common scale",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Matplotlib, `ax.spines['top'].set_visible(False)` is used to:",
+    "options": [
+      "Hide the top border line of the plot",
+      "Remove the title",
+      "Hide the top tick marks",
+      "Make the top border dotted"
+    ],
+    "answer": "Hide the top border line of the plot",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Dash component allows users to pick a range of dates?",
+    "options": [
+      "dcc.DatePickerRange",
+      "dcc.DateRange",
+      "html.DateRange",
+      "dcc.CalendarRange"
+    ],
+    "answer": "dcc.DatePickerRange",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Seaborn, `sns.heatmap` is typically used to visualize:",
+    "options": [
+      "Correlation matrices or 2D rectangular data",
+      "Time series trends",
+      "Geographical maps",
+      "Hierarchical trees"
+    ],
+    "answer": "Correlation matrices or 2D rectangular data",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Bokeh tool allows you to pan (move) the plot?",
+    "options": [
+      "PanTool",
+      "MoveTool",
+      "DragTool",
+      "ScrollTool"
+    ],
+    "answer": "PanTool",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In NetworkX, `nx.shortest_path(G, source, target)` returns:",
+    "options": [
+      "A list of nodes representing the shortest path",
+      "The length of the path as a number",
+      "A boolean indicating if a path exists",
+      "A list of edges"
+    ],
+    "answer": "A list of nodes representing the shortest path",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Matplotlib, to save a figure with a transparent background, you use:",
+    "options": [
+      "plt.savefig('name.png', transparent=True)",
+      "plt.save('name.png', alpha=0)",
+      "plt.export('name.png', bg=None)",
+      "plt.savefig('name.png', background='none')"
+    ],
+    "answer": "plt.savefig('name.png', transparent=True)",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Plotly trace type is used for a 3D scatter plot?",
+    "options": [
+      "go.Scatter3d",
+      "go.ScatterThreeD",
+      "go.Point3d",
+      "go.Plot3d"
+    ],
+    "answer": "go.Scatter3d",
+    "difficulty": "Moderate",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Dash, `dash.no_update` is used to:",
+    "options": [
+      "Prevent a specific output from being updated in a callback",
+      "Stop the entire app",
+      "Pause the callback execution",
+      "Return an empty string"
+    ],
+    "answer": "Prevent a specific output from being updated in a callback",
+    "difficulty": "Hard",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Seaborn, `hue` parameter is used to:",
+    "options": [
+      "Group data by a variable and assign different colors",
+      "Set the transparency",
+      "Change the marker shape",
+      "Sort the data"
+    ],
+    "answer": "Group data by a variable and assign different colors",
+    "difficulty": "Easy",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which NetworkX function calculates the degree of all nodes in the graph?",
+    "options": [
+      "nx.degree(G) or G.degree",
+      "nx.calculate_degree(G)",
+      "nx.node_degree(G)",
+      "nx.get_degree(G)"
+    ],
+    "answer": "nx.degree(G) or G.degree",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Bokeh glyph draws a simple line connecting points?",
+    "options": [
+      "p.line()",
+      "p.draw_line()",
+      "p.connect()",
+      "p.curve()"
+    ],
+    "answer": "p.line()",
+    "difficulty": "Easy",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "What is 'Chartjunk'?",
+    "options": [
+      "Visual elements in a chart that are not necessary to comprehend the information",
+      "A chart with no data",
+      "A broken chart file",
+      "A chart type that is outdated"
+    ],
+    "answer": "Visual elements in a chart that are not necessary to comprehend the information",
+    "difficulty": "Easy",
+    "topic": "Introduction to Visualization"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Matplotlib, `ax.set_aspect('equal')` ensures that:",
+    "options": [
+      "One unit on the x-axis is equal in physical length to one unit on the y-axis",
+      "The plot is square in shape",
+      "The x and y limits are the same",
+      "The grid lines are equally spaced"
+    ],
+    "answer": "One unit on the x-axis is equal in physical length to one unit on the y-axis",
+    "difficulty": "Moderate",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Dash component is used for uploading files?",
+    "options": [
+      "dcc.Upload",
+      "dcc.File",
+      "html.Upload",
+      "dcc.Import"
+    ],
+    "answer": "dcc.Upload",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Seaborn, `sns.violinplot` combines a box plot with:",
+    "options": [
+      "A kernel density estimation (KDE) plot",
+      "A scatter plot",
+      "A bar chart",
+      "A line plot"
+    ],
+    "answer": "A kernel density estimation (KDE) plot",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Plotly function saves the figure as an interactive HTML file?",
+    "options": [
+      "fig.write_html()",
+      "fig.save_web()",
+      "fig.export_html()",
+      "fig.to_html()"
+    ],
+    "answer": "fig.write_html()",
+    "difficulty": "Easy",
+    "topic": "Plotly"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In NetworkX, `G = nx.DiGraph()` creates:",
+    "options": [
+      "A directed graph",
+      "An undirected graph",
+      "A multigraph",
+      "A weighted graph"
+    ],
+    "answer": "A directed graph",
+    "difficulty": "Easy",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Matplotlib, `plt.tight_layout()` is used to:",
+    "options": [
+      "Automatically adjust subplot parameters to give specified padding",
+      "Remove all margins",
+      "Shrink the figure",
+      "Lock the layout"
+    ],
+    "answer": "Automatically adjust subplot parameters to give specified padding",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Dash library contains the core interactive components like Dropdown and Graph?",
+    "options": [
+      "dash_core_components (dcc)",
+      "dash_html_components (html)",
+      "dash_table",
+      "dash_bootstrap"
+    ],
+    "answer": "dash_core_components (dcc)",
+    "difficulty": "Easy",
+    "topic": "Dash"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In Seaborn, `col_wrap` parameter in `FacetGrid` or `relplot` is used to:",
+    "options": [
+      "Wrap the column facets to a new row after a certain number of columns",
+      "Wrap the text in columns",
+      "Hide columns",
+      "Sort columns"
+    ],
+    "answer": "Wrap the column facets to a new row after a certain number of columns",
+    "difficulty": "Moderate",
+    "topic": "Seaborn"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Bokeh model allows you to create a data table?",
+    "options": [
+      "DataTable",
+      "Table",
+      "Grid",
+      "Spreadsheet"
+    ],
+    "answer": "DataTable",
+    "difficulty": "Moderate",
+    "topic": "Bokeh"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "In NetworkX, the 'Diameter' of a graph is:",
+    "options": [
+      "The maximum eccentricity (the longest shortest path between any two nodes)",
+      "The average path length",
+      "The number of nodes",
+      "The circumference"
+    ],
+    "answer": "The maximum eccentricity (the longest shortest path between any two nodes)",
+    "difficulty": "Moderate",
+    "topic": "Network Analysis"
+  },
+  {
+    "paper": "Model Paper 15",
+    "question": "Which Matplotlib function displays the image data?",
+    "options": [
+      "plt.imshow()",
+      "plt.image()",
+      "plt.show_img()",
+      "plt.pic()"
+    ],
+    "answer": "plt.imshow()",
+    "difficulty": "Easy",
+    "topic": "Matplotlib"
+  }
+]
