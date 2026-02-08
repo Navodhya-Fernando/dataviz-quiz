@@ -13,7 +13,6 @@ A comprehensive, interactive **Streamlit-based** quiz platform designed to maste
 ## Live App
 
 [**🔗 Try the App Here**](https://dataviz-quiz.streamlit.app)
-*(Replace with your actual Streamlit Cloud URL)*
 
 ---
 
